@@ -81,4 +81,10 @@ the exact identities. `Walk.amp_bound` controls the coefficient.
 quantitative reduction. The right side uses `Walk.total`, the sum of
 the norms of the unit correlations on the retained band.
 
+§8, (weil) and the split. `Conductors.weil` reduces the complete sum
+to its actual conductor, including modulus one and vanishing coefficients,
+by the exact unit lift in KloostermanNumerators. `selection_exists`,
+`Selection.complete_cover`, `correlation_eq` and `combined` give the
+positive cover by a single set of divisors for every list.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.

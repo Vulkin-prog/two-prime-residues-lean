@@ -107,3 +107,7 @@ public import PrimeResidues.PathAmplitude
 public import PrimeResidues.SecondError
 public import PrimeResidues.UnitCorrelations
 public import PrimeResidues.DistinctPaths
+public import PrimeResidues.ConductorLift
+public import PrimeResidues.Selection
+public import PrimeResidues.SecondExpansion
+public import PrimeResidues.ConductorSplit

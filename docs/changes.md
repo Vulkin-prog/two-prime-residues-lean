@@ -121,6 +121,20 @@ with the original normalisation, the combined error is Oₖ(R⁻⁴³).
 Both expansions are finite. They give a direct path to §8 without any
 interchange of infinite sums.
 
+## §8. One positive cover, without dyadic conductor ranges
+
+Write D for the small set of working divisors from §7. Treat the first
+frequency as exceptional if it vanishes modulo some d in D with d ≥ R¹⁵.
+This exceptional set can be larger than the one in the paper. Its defining
+test only depends on the first frequency, which preserves the eight factors
+for the moment argument. Off the exceptional set, each second frequency
+admits a divisor d in D annihilating both linear forms, and the actual
+common conductor δ satisfies δ ≥ max(R³,R¹⁸/d). Monotonicity of
+δ^(ε−1/2) therefore controls the Weil–Estermann loss with a factor
+Oε(R^(18ε)), independently of q. This removes both the separate range
+δ > R⁴⁰ and the dyadic grouping. The cover may overcount, with every term
+nonnegative.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
