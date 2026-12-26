@@ -147,3 +147,9 @@ public import PrimeResidues.FourierHyperbola
 public import PrimeResidues.ProductExpansion
 public import PrimeResidues.ProductError
 public import PrimeResidues.RealCompletion
+public import PrimeResidues.ScaledProducts
+public import PrimeResidues.DoubleSieve
+public import PrimeResidues.PrimeMajorant
+public import PrimeResidues.PlateMain
+public import PrimeResidues.PrimeDiscrepancy
+public import PrimeResidues.EffectivePlate

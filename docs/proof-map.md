@@ -132,4 +132,14 @@ The exact count `count_expand` leads through `mode_error` and
 `completion` to [the bounds for integer and real endpoints](../PrimeResidues/RealCompletion.lean)
 in `count_error` and `real_error`.
 
+## §1 and §3, effective bounds
+
+[PrimeDiscrepancy.lean](../PrimeResidues/PrimeDiscrepancy.lean) defines
+`PrimePairs.E` by a supremum over actual real intervals, real cutoffs
+and reduced classes, and proves that the range is finite and nonempty.
+`E_one` checks the case q = 1. In `Hyperbola`, `multiple_error`,
+`sieved_error` and `major_sum` give `effective`. See
+[EffectivePlate.lean](../PrimeResidues/EffectivePlate.lean) for
+`PrimePairs.on_subset` and `PrimePairs.effective_plate`.
+
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.

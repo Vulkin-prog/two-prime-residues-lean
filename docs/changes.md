@@ -227,6 +227,22 @@ length loss in the displayed estimate of §3 by an additive one.
 The arithmetic input is the full composite-modulus Weil–Estermann
 bound from the pinned KloostermanNumerators library.
 
+## §3. Effective majorization before taking limits
+
+For side lengths X,Y and 1 < Z ≤ min(X,Y), the full count of ordered
+prime pairs in every reduced class modulo q is at most
+
+    4 X Y / (φ(q) log² Z) + 260 Z⁴ A(q,X,Y),
+
+where A is the preceding completion error including the rounding term.
+After applying one square weight in each variable, the main terms use
+the exact mean twice and the errors cost at most (4Z)⁴ A. To account
+for primes at most Z, apply the same completion estimate to two
+unweighted strips. This does not require Z to be a function of q.
+The absolute discrepancy on any subset of the prime rectangle is at
+most the larger of this bound and π(X)π(Y)/φ(q). In particular all
+endpoint conventions and the cutoff on the product are covered together.
+
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
