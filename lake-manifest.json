@@ -3,6 +3,18 @@
   "packagesDir": ".lake/packages",
   "packages": [
     {
+      "url": "https://github.com/Vulkin-prog/elliott-halberstam-windows-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "4efb3b705af54850a096b06076dcd656c5898155",
+      "name": "EHWindows",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "4efb3b705af54850a096b06076dcd656c5898155",
+      "inherited": false,
+      "configFile": "lakefile.toml"
+    },
+    {
       "url": "https://github.com/Vulkin-prog/kloosterman-numerators-lean.git",
       "type": "git",
       "subDir": null,

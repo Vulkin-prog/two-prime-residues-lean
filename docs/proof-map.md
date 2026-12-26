@@ -151,4 +151,8 @@ proves `subset_range` for arbitrary subsets. In
 `plate_strong` for the extension, `individual` for the entire initial
 segment and `lemma_3_2` for the printed dyadic range.
 
+## Lemma 2.3. Small conductors
+
+`Distribution.sw_input` uses `LeanLab.PNTPort.PsiChi.psiChi_nonprincipal_bound`. The passage through `PrimePowersError` and `PrimeTheta` yields `theta_saving` for the log-weighted sum over primes. `AbelPrimes` and `PrimeIntervals` treat prefixes and their differences. `Distribution.small_twists` bounds the norm plus log X by a constant times `M/(log X)^A` for every fixed positive A, D, all sufficiently large X, every M at least `X^(1/2)` and every nonprincipal character with modulus at most `(log X)^D`.
+
 Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.

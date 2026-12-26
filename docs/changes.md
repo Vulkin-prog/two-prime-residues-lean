@@ -265,6 +265,10 @@ with both the constant and the threshold independent of D. The estimate
 bounds absolute errors on the scale of the expected count. It does not
 give an asymptotic formula on this enlarged range.
 
+## Lemma 2.3. Small conductors
+
+The proof of Siegel–Walfisz in the pinned Windows dependency suffices, without any zero-free hypothesis. We remove proper prime powers with an elementary count, then remove the logarithmic weights by a finite Abel identity. Splitting at a common threshold `X^(1/4)` works for both prime variables whenever each side is at least `X^(1/2)`. Differencing selects the actual primes in any order-connected set, so this estimate is uniform even at included endpoints or in very short intervals. The constants at this step need not be effective.
+
 Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

@@ -157,3 +157,9 @@ public import PrimeResidues.UniformAllowance
 public import PrimeResidues.UniformPrimeCount
 public import PrimeResidues.PlateRange
 public import PrimeResidues.IndividualPlate
+public import PrimeResidues.ClassicalInput
+public import PrimeResidues.PrimePowersError
+public import PrimeResidues.PrimeTheta
+public import PrimeResidues.AbelPrimes
+public import PrimeResidues.PrimeIntervals
+public import PrimeResidues.SmallTwists

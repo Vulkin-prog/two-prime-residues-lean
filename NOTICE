@@ -23,3 +23,9 @@ Original notices and attributions are preserved in that dependency.
 Targeted imports from Brice Pouly’s KloostermanNumerators (Apache-2.0).
 https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
 Original notices and attributions are preserved in that dependency.
+
+Targeted import of the classical Siegel–Walfisz estimate from the EHWindows port of GoldbachLean.
+https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155
+Copyright 2026 Steve Hubbard. Includes code by the PrimeNumberTheoremAnd contributors.
+Apache License 2.0. Original attributions and port notes in that dependency at
+https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155/THIRD_PARTY/goldbach-lean
