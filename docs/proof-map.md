@@ -11,7 +11,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 4 | A short sum of reciprocals with a moving origin | `lem:six` | Proved |
 | 5 | An eighth power and the repeated indices | `lem:repeat` | Open |
 | 6 | Transforming one set of variables | Supporting argument | Open |
-| 7 | Counting frequencies with a prescribed sum | `lem:det` | Open |
+| 7 | Counting frequencies with a prescribed sum | `lem:det` | Proved |
 | 8 | Combining the two conductor ranges | Supporting argument | Open |
 
 ## Preliminary verifications
@@ -34,4 +34,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 All names below belong to `Residues.Omitted`. [Peeling.lean](../PrimeResidues/Peeling.lean) · `bad_iff`, `Bad.remove` and `supported_le` retain arbitrary higher multiplicities. [MertensRatio.lean](../PrimeResidues/MertensRatio.lean) · `mass_with_log` is the cumulative form. [PowerDyad.lean](../PrimeResidues/PowerDyad.lean) · `power_dyad` and [Reindex.lean](../PrimeResidues/Reindex.lean) · `reindex` localize the estimate. [BadMass.lean](../PrimeResidues/BadMass.lean) · `mass_bad`, `power_cutoff` and `lemma_3_1` give the general bound, the family of power cutoffs and both inequalities of (massbad), respectively. `cost_pos` verifies positivity of the explicit absolute constant.
 
-Lemmas 3.1 and 4.1 are proved, including uniformity in the lower prime cutoff and an extension to shorter intervals. Nine of the eleven numbered statements remain open, including the prime-pair theorem.
+## Section 7 · prescribed sums
+
+In `Residues.Frequencies`, [MinorBounds.lean](../PrimeResidues/MinorBounds.lean) · `obstruction` proves the common divisibility condition over an arbitrary residue ring. [SparseLabels.lean](../PrimeResidues/SparseLabels.lean) · `sparse` counts exceptional primes independently of the target. [FreshPrime.lean](../PrimeResidues/FreshPrime.lean) · `fresh` bounds one step. [TriangularCount.lean](../PrimeResidues/TriangularCount.lean) · `triangular` and `normalized` allow any fixed dimension and any later-label dependence. [ReverseLabels.lean](../PrimeResidues/ReverseLabels.lean) · `path_strong` restores the article order, with the maximum taken separately for every list. [PrescribedSum.lean](../PrimeResidues/PrescribedSum.lean) · `lemma_7_1` reduces the units from q to q′ and handles m = 0 through 6. The frequency box includes both endpoints and uses all integers.
+
+Lemmas 3.1, 4.1 and 7.1 are proved. The last has a constant loss and a weaker modulus hypothesis. Eight of the eleven numbered statements remain open, including the prime-pair theorem.

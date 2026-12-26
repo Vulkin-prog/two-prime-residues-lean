@@ -38,7 +38,13 @@ For all 2 ≤ U ≤ P ≤ 2Q and Q ≥ 2 the exceptional mass is at most an abso
 
 To recover the dyadic bound, weight by log n and remove one whole prime power at a time. The complementary factor stays exceptional and the totient splits exactly. The sum of log m / φ(m) over all prime powers m in each dyad is bounded by Chebyshev's estimates, including the contribution of composite powers. Division by log Q finishes the proof. In particular P = Q^(1/A)/2 gives a bound linear in A for every real A ≥ 1, covering both A = 19 and A = 55. The published numerical proportion estimates still require a separate argument.
 
-Lemmas 3.1 and 4.1 are proved, including uniformity in the lower prime cutoff and an extension to shorter intervals. Nine of the eleven numbered statements remain open, including the prime-pair theorem.
+## Lemma 7.1 · multiplicity with an absolute constant
+
+The full prescribed-sum estimate holds without the subpower loss. For each fixed m ≤ 6, R > 2·6!·4⁶, R ≤ H ≤ R² and q′ ≥ (RH)^m suffice. After division by R⁸ the bound is 2^(8−m) (6+9m)^m (H/R)^m. In particular no second copy of ξ is required in the exponent of the modulus. The proof permits any subfamily of lists, including repeated labels. The more general triangular count works in every fixed dimension, with each unit factor allowed to depend on all preceding choices.
+
+The integer rows are the coefficient vectors multiplied by their own new prime denominator. Choose a maximal nonzero minor E, including the empty minor. Augment by the new row and the numerator column. Expansion down this column gives zero modulo q′ by maximality, even if E is a nonunit. The size estimate saves a factor R because the numerator column is short. The determinant therefore vanishes over the integers. Expansion along the new row forces the prime to divide the new numerator times E. At stage d+1, the bound |E| ≤ R^(3(d+1)) permits at most 3(d+1) exceptional primes greater than R. For all other primes the possible numerators occupy one residue class for each target. This saves the divisor-count loss in this lemma. The other steps in the article's argument are separate.
+
+Lemmas 3.1, 4.1 and 7.1 are proved. The last has a constant loss and a weaker modulus hypothesis. Eight of the eleven numbered statements remain open, including the prime-pair theorem.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

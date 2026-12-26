@@ -30,3 +30,14 @@ public import PrimeResidues.PowerChebyshev
 public import PrimeResidues.PowerDyad
 public import PrimeResidues.Reindex
 public import PrimeResidues.BadMass
+public import PrimeResidues.MaximalMinor
+public import PrimeResidues.MinorBounds
+public import PrimeResidues.MinorScale
+public import PrimeResidues.SparseLabels
+public import PrimeResidues.FrequencyBox
+public import PrimeResidues.FirstCoordinate
+public import PrimeResidues.FreshPrime
+public import PrimeResidues.FutureWeights
+public import PrimeResidues.TriangularCount
+public import PrimeResidues.ReverseLabels
+public import PrimeResidues.PrescribedSum
