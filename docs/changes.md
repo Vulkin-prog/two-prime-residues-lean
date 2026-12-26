@@ -66,6 +66,19 @@ The crossing works directly in ℤ/qℤ, including nonunits and the one-element 
 
 For sequences on the integers, take a cutoff whose square is an interval indicator convolved k times with a uniform discrete interval of length L = ⌈qS⌉. It equals one throughout any chosen translate of the original interval, even at both endpoints. Its transform is the product of the transform of the expanded interval and the kth power of a geometric average. The sum of the tails is independent of the size of the cofactor q after normalization. Two powers of the geometric average pay for summation over all discarded frequencies. This finite replacement is designed for the proof of Theorem 2.1 and does not assert equality with the smooth weights in v1. The proof uses the chord estimate in the pinned KloostermanNumerators library.
 
+## §6. Uniform discrete Poisson approximation
+
+The finite identity on a progression uses the Chinese remainder theorem on qd and
+a complete orthogonality sum. It includes every lift of every residue in the
+window. The convention for the local transform has positive sign, so it is
+evaluated at h/q, corresponding to the paper’s negative argument. Normalising
+by S, the error after truncation at H is at most
+`128(k+7)4^k R^(-60) B/d` when the complete transform is bounded by B and
+d ≤ 4R². It suffices to take kξ ≥ 64 with k+2 averaging operations.
+The constant is uniform in q, both translations and the sampled class.
+The two spare averages give a summable inverse square, avoiding a factor
+depending on the number of frequencies qd.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

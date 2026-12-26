@@ -70,3 +70,7 @@ public import PrimeResidues.ShortTransform
 public import PrimeResidues.TransformDecay
 public import PrimeResidues.Representatives
 public import PrimeResidues.TransformTail
+public import PrimeResidues.CoprimeFourier
+public import PrimeResidues.ShortBand
+public import PrimeResidues.BandScale
+public import PrimeResidues.UniformTail

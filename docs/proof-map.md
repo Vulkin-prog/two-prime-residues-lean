@@ -52,4 +52,10 @@ For (CS), [UnitCrossing.lean](../PrimeResidues/UnitCrossing.lean) · `unique_cro
 
 [Cutoff.lean](../PrimeResidues/Cutoff.lean) · `Smooth.plateau_real` and `Smooth.shift_avg` describe the window. [ShortTransform.lean](../PrimeResidues/ShortTransform.lean) · `Smooth.transform_eq` evaluates its transform. [TransformTail.lean](../PrimeResidues/TransformTail.lean) · `Smooth.tail_sum` bounds the full discarded sum over centred representatives modulo qd.
 
+§6, (poisson) and truncation in the discrete version. In `Smooth`,
+`finite_poisson` in `CoprimeFourier.lean`,
+`normalized_samples` and `error_band` handle any periodic function.
+`Sizes` in `BandScale.lean` records the ranges and `Sizes.approximation` in
+`UniformTail.lean` supplies the error term.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
