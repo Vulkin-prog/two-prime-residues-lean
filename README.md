@@ -8,9 +8,11 @@ PDF SHA-256 · `bec225a2661ea23779d0578c4e19fd26d4c71977de85cff01fd411ab0e317738
 
 The targets are the prime-pair asymptotic in every reduced class outside a common exceptional set of moduli, the aggregate error and the thin-strip consequence.
 
-Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2. No Palomar submission has been made for this work.
+Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2. No Palomar submission has been made for this work.
 
 The local estimate in Theorem 2.1 holds with the same saving for `q ≥ R^(50/3) V^16`, hence uniformly for `q ≥ R^(566/33)` instead of `q ≥ R^18`. There is no upper bound on q.
+
+The individual upper bound in Lemma 3.2 extends to `max(M,N,q) ≤ X^a` for any fixed `a < 4/3`, with `MN = X²`. It applies to arbitrary subsets of the prime rectangle.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
@@ -25,6 +27,6 @@ lake build
 
 The preliminary checks retain the author's CC BY 4.0 license. New code is licensed under Apache-2.0. OpenAI Codex (GPT-6) assisted with the port and verification.
 
-The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies a bound for the divisor count in positive powers of the argument. Its proof is independent of the zero results in that repository.
+The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies the subpower bound for the divisor count and the squarefree divisor expansion of the totient ratio. These proofs are independent of the zero results in that repository.
 
 The pinned dependency [KloostermanNumerators](https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa) supplies the chord estimate, the additive character identities for the finite transforms and the Weil–Estermann estimate for complete Kloosterman sums.

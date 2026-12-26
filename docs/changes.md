@@ -243,7 +243,29 @@ The absolute discrepancy on any subset of the prime rectangle is at
 most the larger of this bound and π(X)π(Y)/φ(q). In particular all
 endpoint conventions and the cutoff on the product are covered together.
 
-Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
+## Lemma 3.2. An extended range for the individual upper bound
+
+Fix a < 4/3. Let M,N be nonnegative with MN = X² and suppose
+max(M,N,q) ≤ X^a, q ≥ 1. For all sufficiently large X, uniformly
+in these parameters, the absolute discrepancy of any subset of the
+ordered prime rectangle is at most
+
+    (256/ε² + 260000) X² / (φ(q) log² X),
+
+where ε > 0 can be any fixed number with 3a + 20ε ≤ 4. Indeed take
+Z = X^ε. Both sides are large enough since X^(2−a) ≤ min(M,N).
+After multiplying the error by φ(q), the additive length term in
+completion gives a bound in terms of √q (q+4M+4N). Bounding τ(q),
+log X and half of log q by Z, the error including log² X costs at
+most 260000 Z^10 X^(3a/2). Chebyshev's upper bound suffices for the
+subtracted term.
+
+This proves the published bound without any lower bound on the modulus,
+with both the constant and the threshold independent of D. The estimate
+bounds absolute errors on the scale of the expected count. It does not
+give an asymptotic formula on this enlarged range.
+
+Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

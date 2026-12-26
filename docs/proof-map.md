@@ -7,7 +7,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | --- | --- | --- | --- |
 | 1 | How many moduli have a missing class? | `th:classes`, `th:all`, `cor:strip` | Open |
 | 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | Theorem 2.1 proved. Proposition 2.2 and Lemma 2.3 open. |
-| 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Lemma 3.1 proved. Lemma 3.2 open. |
+| 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Both proved. |
 | 4 | A short sum of reciprocals with a moving origin | `lem:six` | Proved |
 | 5 | An eighth power and the repeated indices | `lem:repeat` | Proved |
 | 6 | Transforming one set of variables | Supporting argument | Proved by finite transforms |
@@ -142,4 +142,13 @@ and reduced classes, and proves that the range is finite and nonempty.
 [EffectivePlate.lean](../PrimeResidues/EffectivePlate.lean) for
 `PrimePairs.on_subset` and `PrimePairs.effective_plate`.
 
-Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
+## Lemma 3.2
+
+In `PrimePairs`, `allowance_scaled`, `power_budget` and `prime_mean`
+give the uniform estimates. [PlateRange.lean](../PrimeResidues/PlateRange.lean)
+proves `subset_range` for arbitrary subsets. In
+[IndividualPlate.lean](../PrimeResidues/IndividualPlate.lean), see
+`plate_strong` for the extension, `individual` for the entire initial
+segment and `lemma_3_2` for the printed dyadic range.
+
+Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.

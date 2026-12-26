@@ -153,3 +153,7 @@ public import PrimeResidues.PrimeMajorant
 public import PrimeResidues.PlateMain
 public import PrimeResidues.PrimeDiscrepancy
 public import PrimeResidues.EffectivePlate
+public import PrimeResidues.UniformAllowance
+public import PrimeResidues.UniformPrimeCount
+public import PrimeResidues.PlateRange
+public import PrimeResidues.IndividualPlate
