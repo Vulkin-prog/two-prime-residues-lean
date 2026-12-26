@@ -82,3 +82,14 @@ public import PrimeResidues.TwistProduct
 public import PrimeResidues.HalfEdge
 public import PrimeResidues.ColumnIdentity
 public import PrimeResidues.EdgeFunction
+public import PrimeResidues.FiniteEnergy
+public import PrimeResidues.BandEnergy
+public import PrimeResidues.UnitEnergy
+public import PrimeResidues.Consecutive
+public import PrimeResidues.WindowControl
+public import PrimeResidues.Fitted
+public import PrimeResidues.EdgeAverage
+public import PrimeResidues.EdgeMoments
+public import PrimeResidues.FreePair
+public import PrimeResidues.BudgetSix
+public import PrimeResidues.FreeEighth

@@ -64,4 +64,14 @@ For (CS), [UnitCrossing.lean](../PrimeResidues/UnitCrossing.lean) · `unique_cro
 give the pointwise error and complete transform bound.
 `Edge.fibres` identifies equality of x/q on the full frequency box.
 
+§6, (gjfourier), (ms), (max), and the free pair estimate in §8.
+See `Smooth.Sizes.gamma_energy`, `mean_band`, `progresses` and
+`Sizes.samples_g`. For each `Smooth.Edge`, `accuracy` bounds the
+truncation error, `pointwise` and `maximum` cover the original and
+truncated progression, `average_full` and `average` control their
+respective second moments. `eighth` gives (eighth) for the retained band.
+`free_pair`, `budget_six` and `free_eighth` finish the two-frequency sum
+using `Moving.moving_six`. The numerical size condition in `free_eighth`
+ensures the availability of the sixth moment.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.

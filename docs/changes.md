@@ -93,6 +93,20 @@ two neighbouring frequencies to the shifted multiplier has exactly the
 fibres given by equality of the two crossed residues, even for inactive
 frequencies.
 
+## §§6 and 8. Transfer to two unrestricted neighbouring frequencies
+
+A second application of finite Parseval, this time to the original window,
+removes a possible loss of R^ξ in the mean square. This uses injectivity of
+the support modulo qd as soon as R exceeds the fixed window width.
+The remaining maximum is controlled by averaging over literal translates
+of a progression, so there is no partial summation loss. Both the exact
+and the truncated factors satisfy the mean square bound at scale 1/S.
+Combining these bounds with the strengthened sixth moment gives a total
+eighth moment over both free frequencies and all units bounded by
+`C(k) q H² R^(2/3) (1+log R)/S³`. There is no restriction on the two
+frequencies other than their size. The next step is to reassemble the
+eight edges and count the six constrained frequencies.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
