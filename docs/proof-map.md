@@ -159,4 +159,8 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `Distribution.twistSum` is the full sum with the primitive inducing characters in both factors and the principal term omitted. `ConductorWeight` regroups it exactly, including nonsquarefree moduli. `FullLargeSieve` keeps the conductor weight in the primitive transfer from PrimeVariance. `SievedSide` and `SievedPair` prove the weighted mean square and the two-sided prefix estimate. `PrefixComparison`, `ConductorCofactor` and `SievedConductor` yield the effective inequality `Distribution.sieve_estimate`. `SieveIntercept` and `SieveLevel` give `Distribution.twists_strong`, then `Distribution.lemma_2_3` for all D ≥ A−1.
 
+## Proposition 2.2. Uniformity over intervals and product cutoffs
+
+`PrimeGrid` and `CornerCount` define the tiles and prove `PrimePairs.rim_card` and `tile_full`. `CornerPrice` bounds the signed error on any subset using its complement. `GridTransfer` proves `PrimePairs.grid_transfer` for an arbitrary finite collection of positive moduli satisfying `RectBound`. `GridPower` quantifies the required precision as 3A+2B when the reciprocal totient mass is O(L^B). The fixed-rectangle hypothesis is explicit at this step.
+
 Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.

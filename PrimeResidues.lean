@@ -173,3 +173,8 @@ public import PrimeResidues.ConductorCofactor
 public import PrimeResidues.SievedConductor
 public import PrimeResidues.SieveIntercept
 public import PrimeResidues.SieveLevel
+public import PrimeResidues.PrimeGrid
+public import PrimeResidues.CornerCount
+public import PrimeResidues.CornerPrice
+public import PrimeResidues.GridTransfer
+public import PrimeResidues.GridPower

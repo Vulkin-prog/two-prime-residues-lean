@@ -281,6 +281,16 @@ Thus the exponent C₁ = A − 1 suffices in the lemma. For instance A = 1 allow
 * Apply Cauchy before removing the weight. The resulting prefix is bounded by 7200 (X/L) times X + (√M+√N)n + n². Compare prefixes against an atom X at 1 and the sequence √M+√N+2d. The decreasing test 1/max(L^A,d) gives a term linear in n with no extra logarithm. Cover d ≤ L^A separately by the previous estimate with exponent A+1.
 * Sum over the complementary factor m = q/d using φ(md) ≥ φ(m)φ(d). Only the constant part of the affine bound pays the harmonic loss. The linear part uses the convergent sum of 1/(mφ(m)), bounded by 4. This proof concerns (ls) before maximizing over intervals. No sharpness is asserted.
 
+## Proposition 2.2. A discrete boundary argument
+
+The grid needs no regularity assumption at the endpoints. Partition the positive integer axes at multiples of ⌈4M/k⌉ and ⌈4N/k⌉. Along each grid diagonal only the first and last occupied cells can be cut. In fact every point in an intermediate tile lies coordinatewise between two points of the region. This puts both coordinates in the required intervals and the upper point certifies the product cutoff. There are at most 4k boundary cells in all. Positivity on a subset and its complement bounds each extra cost by the full cell cardinality divided by φ(q).
+
+For 1 ≤ k ≤ min(M,N), a fixed-rectangle bound R on the sum of absolute errors, valid for every choice of classes depending on the modulus, therefore yields
+
+    ∑ E_q(M,N) ≤ k² R + (100 MN/k) ∑ 1/φ(q).
+
+On a dyadic interval k = floor(L^A) suffices for precision A, given fixed-rectangle precision 3A. For an initial interval use floor(L^(A+1)) and 3A+2. The maximum over all cuts is realized, since the finite set of pairs has only finitely many subsets.
+
 Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
