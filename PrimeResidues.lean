@@ -206,3 +206,5 @@ public import PrimeResidues.StripDivision
 public import PrimeResidues.MovingEndpoint
 public import PrimeResidues.StripCut
 public import PrimeResidues.StripAggregate
+public import PrimeResidues.ExceptionCount
+public import PrimeResidues.ExceptionalSet

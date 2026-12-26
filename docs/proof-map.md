@@ -183,4 +183,8 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `PrimeWindow` uses the prime number theorem from Mathlib. `Strip.mem_strip` specifies the set of integers in (strip), and `Strip.times_inj` proves uniqueness. `StripCard` and `StripDivision` count it. `MovingEndpoint` defines the maximal discrepancy of an integer set, with the usual residue-class summand by `standard_delta`. `Strip.signed_eq` in `StripCut` is the identity with two cutoffs. `StripAggregate` proves `Strip.strip_strong` and `Strip.corollary_1_3`.
 
+## Theorem 1.1. Exceptional set before the numerical proportions
+
+`Density.target`, `Density.exceptional` and `Density.majority` encode the common tolerance and its complementary sets. `Density.good_misses` gives the power saving inside the eligible family and `Density.exceptions` gives (exceptions). Neither estimate alone establishes the numerical proportions.
+
 Theorems 1.2 and 2.1, Corollary 1.3, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 remains open.

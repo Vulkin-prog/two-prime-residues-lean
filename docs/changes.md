@@ -331,6 +331,10 @@ The extension of Theorem 1.2 allows both W and B up to (a−1) log X for any fix
 
 for all sufficiently large X. For the lower bound take floor(W) full half-open intervals with ratio two. For the upper bound and the error use at most 3W such intervals, with the final interval truncated. No asymptotic formula for a sum over a very short prime interval is needed. The map (p,r) ↦ pr is injective throughout the strip by p ≤ X < r. Clamping the moving endpoint to [X²,2X²] makes the difference of the two product cuts exact also when y ≤ X².
 
+## Theorem 1.1. Order of the exceptional set
+
+For 1 ≤ V ≤ √Q the good moduli that miss the simultaneous error tolerance number at most O_A(Q/(log Q)^3). The proof applies Proposition 2.2 at precision A+3 and compares the two logarithms directly. The omitted moduli give the stated exceptional set. Its order bound extends to all V ≥ 1 by the elementary count of the whole dyadic interval once V exceeds √Q. In that last range it need not give a positive proportion.
+
 Theorems 1.2 and 2.1, Corollary 1.3, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 remains open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
