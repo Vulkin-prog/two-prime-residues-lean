@@ -295,6 +295,14 @@ On a dyadic interval k = floor(L^A) suffices for precision A, given fixed-rectan
 
 Combining the last two estimates gives the initial-range conclusion with D = 3A+1 for any A > 0. Both sides need only exceed or equal √X. This time the class, the endpoints and the product cutoff can all vary with the modulus. The result uses exact cancellation of the principal character. Changing level and removing one prime costs at most 1 + ω(q) on either side, also when the removed prime divides the modulus.
 
+## Proposition 2.2. Recovery for one block
+
+The exact split by the Chinese remainder theorem takes place before any absolute values. The proof uses the actual signed kernel of Theorem 2.1 on prime indicators, extended by zero. A single partition at spacing Q/V works for every label t in (R,2R] and uses at most 5MV/Q pieces on the first side. This yields the published recovery estimate with the weaker cofactor restriction
+
+    R · R^(50/3) · V^16 ≤ Q/2.
+
+No compatibility between classes chosen at different moduli is needed. The second piece is bounded by 100 times the left side of (ls) at level 2Q/R.
+
 Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

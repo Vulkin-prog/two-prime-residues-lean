@@ -181,3 +181,8 @@ public import PrimeResidues.GridPower
 public import PrimeResidues.PrimeOrthogonality
 public import PrimeResidues.MissingPrimes
 public import PrimeResidues.InitialRange
+public import PrimeResidues.SplitPrime
+public import PrimeResidues.LocalToPrime
+public import PrimeResidues.CommonPartition
+public import PrimeResidues.PrimeBlock
+public import PrimeResidues.RecoveredRectangle

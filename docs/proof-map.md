@@ -167,4 +167,8 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `Distribution.rectangle_identity` in `PrimeOrthogonality` expands the signed discrepancy. `MissingPrimes` proves `removed_error`, `removed_rectangle` with a factor 25, and the specialization `plain_rectangle`. `InitialRange` combines `fixed_initial` with the grid and the reciprocal totient mass. `Distribution.small_moduli` is the full estimate for every Z ≤ X/(log X)^(3A+1).
 
+## Proposition 2.2. One block
+
+`Transfer.split_rectangle` is the exact sum of (piece1) and (piece2), with both prime sets pruned at t only in the second term. `LocalToPrime` matches (piece1) to the bilinear operator over integers. `CommonPartition` splits the prime ranges, `PrimeBlock` handles the weight 1/(t−1), and `Transfer.recovered` and `Transfer.block_estimate` in `RecoveredRectangle` give the two bounds for all allowed cofactors.
+
 Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.
