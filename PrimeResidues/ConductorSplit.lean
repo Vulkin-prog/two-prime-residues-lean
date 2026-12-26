@@ -53,12 +53,12 @@ theorem discard_phase (k L : ℕ) (S H : ℝ) (b : ℤ) (h : Octet) :
   exact eight_prod _
 
 def smallTerm (k L : ℕ) (R S H : ℝ) (b : ℤ) (d : ℕ) :=
-  if R^15 ≤ d then
+  if R^13 ≤ d then
     ∑ i : Pos, ∑ h ∈ aSet W H d, localMoment W k L S H b i (h i) (h (i+1))
   else 0
 
 def smallH (k L : ℕ) (R S H : ℝ) (b : ℤ) (d : ℕ) (h : Octet) :=
-  if R^15 ≤ d ∧ vanishes d (W.A h) then
+  if R^13 ≤ d ∧ vanishes d (W.A h) then
     ∑ i : Pos, localMoment W k L S H b i (h i) (h (i+1))
   else 0
 
@@ -71,16 +71,16 @@ theorem small_nonneg (k L : ℕ) (R S H : ℝ) (b : ℤ) (d : ℕ) (h : Octet) :
 
 theorem sum_small (k L : ℕ) (R S H : ℝ) (b : ℤ) (d : ℕ) :
     (∑ h ∈ freqBox H, smallH W k L R S H b d h) = smallTerm W k L R S H b d := by
-  by_cases hd : R^15 ≤ d
+  by_cases hd : R^13 ≤ d
   · simp only [smallH,smallTerm,hd,true_and,ite_true,aSet,←sum_filter]
     rw [sum_comm]
   · simp [smallH,smallTerm,hd]
 
 theorem combined (U : Fitted k L q R S V H ξ) (J : W.good R)
-    (P : Selection q R ε C T) (b : ℤ) :
-    W.total k L S H b ≤ ∑ d ∈ T, (smallTerm W k L R S H b d + largeTerm W k R H ε C d) := by
+    (P : Selection q R V ε C T) (b : ℤ) :
+    W.total k L S H b ≤ ∑ d ∈ T, (smallTerm W k L R S H b d + largeTerm W k R V H ε C d) := by
   let Lg (d : ℕ) (h : Octet) :=
-    if vanishes d (W.A h) then secondWeight k R * (bCount W H d * loss R ε C d) else 0
+    if vanishes d (W.A h) then secondWeight k R * (bCount W H d * loss R V ε C d) else 0
   have he (h : Octet) : ‖W.correlation k L S H b h‖ ≤
       ∑ d ∈ T, (smallH W k L R S H b d h + Lg d h) := by
     rw [sum_add_distrib]
@@ -93,7 +93,7 @@ theorem combined (U : Fitted k L q R S V H ξ) (J : W.good R)
             (fun d _ ↦ small_nonneg W k L R S H b d h) hd)
       · apply sum_nonneg
         intro d _
-        have := loss_nonneg U.pos P.cost ε d
+        have := loss_nonneg V U.pos P.cost ε d
         unfold Lg secondWeight
         split <;> positivity
     · exact le_add_of_nonneg_of_le (sum_nonneg (fun d _ ↦

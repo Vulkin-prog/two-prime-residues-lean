@@ -103,4 +103,15 @@ packages the same result using `Repeats.Data`, `Problem` and
 for the quantitative deduction, `full_bound` for the extension by
 zero and `bounded` for all remaining R.
 
+## Theorem 2.1 with a smaller cofactor
+
+`Conductors.required`, `required_max` and `required_original` in
+[RequiredScale.lean](../PrimeResidues/RequiredScale.lean) compare the
+three scales. See `Conductors.budget_square` in
+[ConductorBudget.lean](../PrimeResidues/ConductorBudget.lean) for the
+sharper inequality. In [LocalPower.lean](../PrimeResidues/LocalPower.lean)
+`Conductors.local_strong` uses the variable threshold and
+`Conductors.uniform_strong` gives the uniform exponent 566/33.
+`theorem_2_1` is now a corollary.
+
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.

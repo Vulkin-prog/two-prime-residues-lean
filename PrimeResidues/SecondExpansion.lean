@@ -67,18 +67,18 @@ def bCount (H : ℝ) (d : ℕ) :=
 def aSet (H : ℝ) (d : ℕ) :=
   (freqBox H).filter fun h ↦ vanishes d (W.A h)
 
-def largeTerm (k : ℕ) (R H ε C : ℝ) (d : ℕ) :=
-  (aSet W H d).card * (secondWeight k R * (bCount W H d * loss R ε C d))
+def largeTerm (k : ℕ) (R V H ε C : ℝ) (d : ℕ) :=
+  (aSet W H d).card * (secondWeight k R * (bCount W H d * loss R V ε C d))
 
 theorem large_h (U : Fitted k L q R S V H ξ) (J : W.good R)
-    (P : Selection q R ε C T) (b : ℤ) {h : Octet} (hu : ¬ exception R T (W.A h)) :
+    (P : Selection q R V ε C T) (b : ℤ) {h : Octet} (hu : ¬ exception R T (W.A h)) :
     ‖W.correlation k L S H b h‖ ≤
     ∑ d ∈ T, if vanishes d (W.A h) then secondWeight k R *
-      (bCount W H d * loss R ε C d) else 0 := by
+      (bCount W H d * loss R V ε C d) else 0 := by
   rw [correlation_eq]
   have he (t : Octet) : ‖weightB W k L S b h t * complete (W.A h) (W.B t)‖ ≤
       ∑ d ∈ T, secondWeight k R *
-        (if vanishes d (W.A h) ∧ vanishes d (W.B t) then loss R ε C d else 0) := by
+        (if vanishes d (W.A h) ∧ vanishes d (W.B t) then loss R V ε C d else 0) := by
     rw [norm_mul,←mul_sum]
     exact mul_le_mul (weight_bound W U J b h t) (P.complete_cover hu (W.B t))
       (norm_nonneg _) (by unfold secondWeight; positivity)
@@ -91,8 +91,8 @@ theorem large_h (U : Fitted k L q R S V H ξ) (J : W.good R)
 
 omit [NeZero q] in
 theorem large_nonneg (hr : 0 < R) (hc : 1 ≤ C) (k : ℕ) (H ε : ℝ) (d : ℕ) :
-    0 ≤ largeTerm W k R H ε C d := by
-  have he := loss_nonneg hr hc ε d
+    0 ≤ largeTerm W k R V H ε C d := by
+  have he := loss_nonneg V hr hc ε d
   unfold largeTerm secondWeight
   positivity
 

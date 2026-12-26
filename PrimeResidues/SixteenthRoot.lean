@@ -62,10 +62,10 @@ theorem root_pos (hr : 0 < R) (hv : 0 < V) (η : ℝ) : 0 < rootRate R V η :=
 variable (U : Fitted k L q R S V H ξ)
 include U
 
-variable (hc : 1 ≤ C) (ha : 35*ξ ≤ 16*η)
+variable (hc : 1 ≤ C) (ha : 38*ξ ≤ 16*η)
 include hc ha
 
-theorem sixteen : 2*traceBudget k R S V H ξ C + errorC (blockCost (width (k+2)))/√R ≤
+theorem sixteen : 2*traceBudget k R S V H ξ ξ C + errorC (blockCost (width (k+2)))/√R ≤
     (traceFactor k C ξ * rootRate R V η)^16 := by
   have hr := U.pos
   have he := one_rate U (show 0 ≤ η by linarith [U.small])

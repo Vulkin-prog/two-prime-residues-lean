@@ -40,7 +40,7 @@ theorem thresholds (k : ℕ) :
     with R a b c d e f using ⟨a,b,c,d,e,f⟩
 
 theorem choice (hη : 0 < η) :
-    ∃ ξ : ℝ, ∃ k : ℕ, 0 < ξ ∧ ξ ≤ 1/1000 ∧ 64 ≤ ξ*k ∧ 35*ξ ≤ 16*η := by
+    ∃ ξ : ℝ, ∃ k : ℕ, 0 < ξ ∧ ξ ≤ 1/1000 ∧ 64 ≤ ξ*k ∧ 38*ξ ≤ 16*η := by
   let ξ := min (1/1000:ℝ) (η/3)
   have he : 0 < ξ := by unfold ξ; positivity
   obtain ⟨k,hk⟩ := exists_nat_gt (64/ξ)
@@ -48,8 +48,8 @@ theorem choice (hη : 0 < η) :
     by linarith [show ξ ≤ η/3 from min_le_right _ _]⟩
 
 /-- Uniform in the modulus, prime labels, supports, translations and coefficients. -/
-theorem theorem_2_1 (hη : 0 < η) :
-    ∃ K : ℝ, 0 < K ∧ ∀ (R V : ℝ) (q : ℕ), 2 ≤ R → R^18 ≤ q →
+theorem local_strong (hη : 0 < η) :
+    ∃ K : ℝ, 0 < K ∧ ∀ (R V : ℝ) (q : ℕ), 2 ≤ R → required R V ≤ q →
       1 ≤ V → V ≤ R^(1/33:ℝ) →
       ∀ (D₀ : Data q) (α β : ℤ → ℂ), Problem D₀ α β R (R/V) →
       ∑ t, ‖bilinear D₀ α β t‖ ≤ K*q*(R/V)^2*saving R V η := by
@@ -62,7 +62,7 @@ theorem theorem_2_1 (hη : 0 < η) :
   have hr' : 1 < R := by linarith
   have hp := zero_lt_one.trans hr'
   have hvp := zero_lt_one.trans_le hv
-  have hq' : 0 < q := by exact_mod_cast (pow_pos hp 18).trans_le hq
+  have hq' : 0 < q := by exact_mod_cast (required_pos hr'.le hv).trans_le hq
   have : NeZero q := ⟨hq'.ne'⟩
   have hs := saving_pos hp hvp η
   have mono {c c' : ℝ} (he : c ≤ c') :
@@ -72,9 +72,29 @@ theorem theorem_2_1 (hη : 0 < η) :
   rcases le_total R X with he|he
   · exact (bounded hr'.le hv hu hη.le he h).trans (mono (le_max_right _ _))
   obtain ⟨h₁,h₂,h₃,h₄,h₅,h₆⟩ := hX R he
-  obtain ⟨T,P⟩ := hC R hr' q hq
+  obtain ⟨T,P⟩ := hC R V hr' hv hu q hq
   have U := make_fitted h₁ hv hu hq hx ht hk h₂ h₃
   exact (full_bound U h₄ h₅ h₆ P ha h).trans (mono (le_max_left _ _))
+
+/-- Uniform simplified threshold for the full range of V. -/
+theorem uniform_strong (hη : 0 < η) :
+    ∃ K : ℝ, 0 < K ∧ ∀ (R V : ℝ) (q : ℕ), 2 ≤ R → R^(566/33:ℝ) ≤ q →
+      1 ≤ V → V ≤ R^(1/33:ℝ) →
+      ∀ (D₀ : Data q) (α β : ℤ → ℂ), Problem D₀ α β R (R/V) →
+      ∑ t, ‖bilinear D₀ α β t‖ ≤ K*q*(R/V)^2*saving R V η := by
+  obtain ⟨K,hk,h⟩ := local_strong hη
+  exact ⟨K,hk,fun R V q hr hq hv hu ↦ h R V q hr
+    ((required_max (by linarith) hv hu).trans hq) hv hu⟩
+
+/-- The published cofactor range. -/
+theorem theorem_2_1 (hη : 0 < η) :
+    ∃ K : ℝ, 0 < K ∧ ∀ (R V : ℝ) (q : ℕ), 2 ≤ R → R^18 ≤ q →
+      1 ≤ V → V ≤ R^(1/33:ℝ) →
+      ∀ (D₀ : Data q) (α β : ℤ → ℂ), Problem D₀ α β R (R/V) →
+      ∑ t, ‖bilinear D₀ α β t‖ ≤ K*q*(R/V)^2*saving R V η := by
+  obtain ⟨K,hk,h⟩ := local_strong hη
+  exact ⟨K,hk,fun R V q hr hq hv hu ↦ h R V q hr
+    ((required_original (by linarith) hv hu).trans hq) hv hu⟩
 
 theorem supported_intervals (hη : 0 < η) :
     ∃ K : ℝ, 0 < K ∧ ∀ (R V S : ℝ) (q : ℕ), 2 ≤ R → R^18 ≤ q →

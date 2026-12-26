@@ -130,3 +130,4 @@ public import PrimeResidues.Enlargement
 public import PrimeResidues.UniformBilinear
 public import PrimeResidues.BoundedScales
 public import PrimeResidues.LocalPower
+public import PrimeResidues.RequiredScale

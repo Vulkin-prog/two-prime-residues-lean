@@ -64,7 +64,7 @@ theorem constrained (i : Pos) (b : ℤ) (hs : Scale R H 6 d) (hv : d ∣ q) :
 theorem small_sum (b : ℤ) (hs : Scale R H 6 d) (hv : d ∣ q) :
     ∑ t : Lists D₀, smallTerm (walkOf D₀ hl t) k L R S H b d ≤
       R^8 * smallBudget k R S H := by
-  by_cases hh : R^15 ≤ d
+  by_cases hh : R^13 ≤ d
   · simp only [smallTerm,ite_eq_left hh]
     rw [sum_comm]
     refine (sum_le_sum (fun i _ ↦ constrained D₀ hl U hT i b hs hv)).trans_eq ?_

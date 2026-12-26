@@ -44,7 +44,7 @@ theorem c_trace_pos (hk : 1 ≤ C) (ht : 0 < ξ) (k : ℕ) : 0 < cTrace k C ξ :
 variable (U : Fitted k L q R S V H ξ)
 include U
 
-variable (hc : 1 ≤ C) (ha : 35*ξ ≤ 16*η)
+variable (hc : 1 ≤ C) (ha : 38*ξ ≤ 16*η)
 include hc ha
 
 theorem small_rate :
@@ -64,7 +64,7 @@ theorem small_rate :
     ring
 
 theorem large_rate :
-    ampCost k / V^16 * (C*R^ξ*largeBudget k R H ξ C) ≤
+    ampCost k / V^16 * (C*R^ξ*largeBudget k R V H ξ ξ C) ≤
       cLarge k C * rate R V η := by
   have hr := U.pos
   have hv := U.vp
@@ -73,11 +73,11 @@ theorem large_rate :
   have hp : 0 ≤ cLarge k C := by unfold cLarge; positivity
   have ht := zero_lt_one.trans_le hc
   refine le_trans (le_of_eq ?_) (mul_le_mul_of_nonneg_left
-    (mul_le_mul (compare_sqrt U) (compare_T U ha) (by positivity) (base_pos hr hv).le) hp)
-  rw [large_formula U,cLarge]
+    (mul_le_mul_of_nonneg_left (compare_T U ha) (base_pos hr hv).le) hp)
+  rw [large_formula U,cLarge,baseLoss]
   field_simp
 
-theorem trace_rate : traceBudget k R S V H ξ C ≤ cTrace k C ξ * rate R V η := by
+theorem trace_rate : traceBudget k R S V H ξ ξ C ≤ cTrace k C ξ * rate R V η := by
   have hr := U.pos
   have hw := total_pos k
   have ht : 0 ≤ η := by linarith [U.small]

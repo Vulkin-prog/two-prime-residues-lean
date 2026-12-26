@@ -47,7 +47,7 @@ theorem compare_sqrt : 1/√R ≤ baseLoss R V := by
   rw [←rpow_mul_natCast hr.le]
   exact rpow_le_rpow_of_exponent_le U.one (by norm_num)
 
-theorem compare_T (ha : 35*ξ ≤ 16*η) : (R^ξ)^35 ≤ R^(16*η) := by
+theorem compare_T (ha : 38*ξ ≤ 16*η) : (R^ξ)^38 ≤ R^(16*η) := by
   rw [←rpow_mul_natCast U.pos.le]
   apply rpow_le_rpow_of_exponent_le U.one
   push_cast
@@ -57,7 +57,7 @@ theorem one_rate (he : 0 ≤ η) : 1/√R ≤ rate R V η :=
   (compare_sqrt U).trans (le_mul_of_one_le_right (base_pos U.pos U.vp).le
     (one_le_rpow U.one (by positivity)))
 
-theorem near_rate (ha : 35*ξ ≤ 16*η) :
+theorem near_rate (ha : 38*ξ ≤ 16*η) :
     (R^ξ)^9*(1+log R) ≤ (1+1/ξ)*R^(16*η) := by
   have hr := U.pos
   have hs := U.small
@@ -67,7 +67,7 @@ theorem near_rate (ha : 35*ξ ≤ 16*η) :
   refine (mul_le_mul_of_nonneg_left ht (by positivity)).trans ?_
   rw [mul_left_comm,←pow_succ]
   exact mul_le_mul_of_nonneg_left ((pow_le_pow_right₀ hh
-    (by decide : 9+1 ≤ 35)).trans (compare_T U ha)) (by positivity)
+    (by decide : 9+1 ≤ 38)).trans (compare_T U ha)) (by positivity)
 
 end Conductors
 

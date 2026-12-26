@@ -104,7 +104,7 @@ and the truncated factors satisfy the mean square bound at scale 1/S.
 Combining these bounds with the strengthened sixth moment gives a total
 eighth moment over both free frequencies and all units bounded by
 `C(k) q H² R^(2/3) (1+log R)/S³`. There is no restriction on the two
-frequencies other than their size. The next step is to reassemble the
+frequencies other than their size. The subsequent steps reassemble the
 eight edges and count the six constrained frequencies.
 
 ## §6. The complete path identity with errors
@@ -121,7 +121,7 @@ with the original normalisation, the combined error is Oₖ(R⁻⁴³).
 Both expansions are finite. They give a direct path to §8 without any
 interchange of infinite sums.
 
-## §8. One positive cover, without dyadic conductor ranges
+## §8. One positive cover, without dyadic conductor ranges (initial proof at d167a1a)
 
 Write D for the small set of working divisors from §7. Treat the first
 frequency as exceptional if it vanishes modulo some d in D with d ≥ R¹⁵.
@@ -135,7 +135,7 @@ Oε(R^(18ε)), independently of q. This removes both the separate range
 δ > R⁴⁰ and the dyadic grouping. The cover may overcount, with every term
 nonnegative.
 
-## §8. The budget as one squared inequality
+## §8. The budget as one squared inequality (initial proof at d167a1a)
 
 The two free neighbours are separated by an explicit permutation on
 eight positions. After projection onto the other positions, the exact
@@ -160,6 +160,32 @@ only where used. Empty supports and small values of R are included.
 The two threshold arguments, the absorption of the logarithm and the
 passage through the sixteenth root are part of the proof.
 No prime-distribution hypothesis is used in this theorem.
+
+## Theorem 2.1. A smaller cofactor at the same saving
+
+Replace R¹⁸ by T = R^(50/3) V^16 throughout the construction of the
+working divisors. This is at most R^(566/33) on the entire admissible
+range. For V = 1 it suffices to take q ≥ R^(50/3). All translations
+remain arbitrary. There is no upper bound on q.
+
+Move the exceptional cutoff from R¹⁵ to R¹³. This still dominates
+(RH)^6 with H = R^(1+ξ) V and 0 < ξ ≤ 1/1000. Elsewhere the lower
+bound for the conductor becomes D = max(R³,T/d). Keep the exact cost
+of the shortening in the square inequality
+
+    D min(R,d)² R^(2m) (R^ξ)^6 ≥ R^(50/3) V^10.
+
+Here m is the largest integer at most 6 with (RH)^m ≤ d. For d ≤ R
+use Dd ≥ T. For d ≥ R and m = 6 the left hand side is at least R^17,
+which suffices because V^10 ≤ R^(10/33). For d ≥ R and m < 6,
+maximality gives d ≤ R^(2m+2) (R^ξ)^6 V^6. The loss of V^6 cancels
+exactly against the difference between the two powers of V.
+The extra powers of R^ξ are absorbed before taking the sixteenth root.
+
+This concerns the local estimate. No new density exponent or priority
+claim is made. The comparisons in §2 of the paper use different
+restrictions on the supports and on q. In particular 50/3 is still
+larger than 16.54 in the cited bounded-cofactor result.
 
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
 

@@ -56,15 +56,18 @@ theorem small_formula :
 
 
 theorem large_formula (C : ℝ) :
-    largeBudget k R H ξ C = largeConstant k * C * V^16 * (R^ξ)^34 / √R := by
+    largeBudget k R V H ξ ξ C = largeConstant k * C * V^11 * (R^ξ)^37 * R^(-(1/3:ℝ)) := by
   have hr := U.pos
   have hv := U.vp
   have ht : R^(18*ξ) = (R^ξ)^18 := by
     rw [mul_comm (18:ℝ)]
     simpa using rpow_mul_natCast hr.le ξ 18
-  unfold largeBudget largeConstant secondWeight
-  rw [U.band,rpow_add hr,rpow_one,ht]
+  unfold largeBudget largeConstant secondWeight needed
+  rw [U.band,rpow_add hr,rpow_one,ht,
+    show (25/3:ℝ) = 8+1/3 by norm_num,rpow_add hr, rpow_neg hr.le]
+  norm_num
   field_simp
+  ring
 
 
 end Conductors

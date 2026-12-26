@@ -59,9 +59,9 @@ theorem feasible (hR : threshold 6 < R) (hd : 1 ≤ (d:ℝ)) :
     Scale R H (numSteps R H d) d :=
   ⟨(threshold_le (length6 _ _ _)).trans_lt hR,U.hmin,U.hmax,works _ _ hd⟩
 
-theorem feasible6 (hR : threshold 6 < R) (hd : R^15 ≤ d) : Scale R H 6 d :=
+theorem feasible6 (hR : threshold 6 < R) (hd : R^13 ≤ d) : Scale R H 6 d :=
   ⟨hR,U.hmin,U.hmax,(short_scale U (le_refl 6)).trans
-    ((pow_le_pow_right₀ U.one (by decide : 2*6+1 ≤ 15)).trans hd)⟩
+    ((pow_le_pow_right₀ U.one (by decide : 2*6+1 ≤ 13)).trans hd)⟩
 
 end Conductors
 

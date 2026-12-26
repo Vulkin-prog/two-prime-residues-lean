@@ -34,7 +34,7 @@ structure Problem (D₀ : Data q) (α β : ℤ → ℂ) (R S : ℝ) : Prop where
 theorem full_bound [NeZero q] (U : Fitted k L q R S V H ξ)
     (hT : 8*(2*span k+3) ≤ R^(2/3:ℝ)) (hR : threshold 6 < R)
     (hr : (16*(blockCost (width (k+2)))^4)^2 ≤ R)
-    (P : Selection q R ξ C T) (ha : 35*ξ ≤ 16*η)
+    (P : Selection q R V ξ C T) (ha : 38*ξ ≤ 16*η)
     (h : Problem D₀ α β R S) :
     ∑ t, ‖bilinear D₀ α β t‖ ≤ largeFactor k C ξ * q * S^2 * saving R V η := by
   have he : 1 ≤ (q:ℝ)*S := one_le_mul_of_one_le_of_one_le
@@ -53,14 +53,14 @@ theorem steps (hr : 1 ≤ R) (hv : 1 ≤ V) (hu : V ≤ R^(1/33:ℝ)) :
     div_le_self (zero_le_one.trans hr) hv⟩
 
 theorem make_fitted (hr : 10 ≤ R) (hv : 1 ≤ V) (hu : V ≤ R^(1/33:ℝ))
-    (hq : R^18 ≤ q) (hx : 0 < ξ) (ht : ξ ≤ 1/1000) (hk : 64 ≤ ξ*k)
+    (hq : required R V ≤ q) (hx : 0 < ξ) (ht : ξ ≤ 1/1000) (hk : 64 ≤ ξ*k)
     (hw : width (k+2) < R) (hc : 16*tailCost k ≤ R) :
     Fitted k ⌈(q:ℝ)*(R/V)⌉₊ q R (R/V) V (R^(1+ξ)*V) ξ := by
-  have hp : 0 < (q:ℝ) := (pow_pos (by linarith : 0 < R) 18).trans_le hq
+  have hp : 0 < (q:ℝ) := (required_pos (by linarith) hv).trans_le hq
   have hp' : 0 < q := by exact_mod_cast hp
   have he : 1 ≤ (q:ℝ)*(R/V) := one_le_mul_of_one_le_of_one_le
     (by exact_mod_cast hp') (steps (by linarith) hv hu).1
-  exact ⟨⟨hr,hx,ht,hk,hv,hu,rfl,rfl,hq,Nat.le_ceil _,by
+  exact ⟨⟨hr,hx,ht,hk,hv,hu,rfl,rfl,(required_three (by linarith) hv).trans hq,Nat.le_ceil _,by
     linarith [Nat.ceil_lt_add_one (zero_le_one.trans he)]⟩,hw,hc⟩
 
 end Conductors

@@ -29,12 +29,13 @@ theorem cost_le (hm : m ≤ 6) : pathCost m ≤ maxCost :=
 
 theorem max_pos : 0 < maxCost := (pathCost_pos 6).trans_le (cost_le le_rfl)
 
-def largeBudget (k : ℕ) (R H ε C : ℝ) :=
-  maxCost * (3*H)^16 * secondWeight k R * (C*R^(18*ε)) / (R^8*√R)
+def largeBudget (k : ℕ) (R V H ξ ε C : ℝ) :=
+  maxCost * (3*H)^16 * secondWeight k R * (C*R^(18*ε)) * (R^ξ)^3 / needed R V
 
-theorem largeBudget_pos (hr : 0 < R) (hh : 0 < H) (hc : 1 ≤ C) (k : ℕ) (ε : ℝ) :
-    0 < largeBudget k R H ε C := by
+theorem largeBudget_pos (hr : 0 < R) (hv : 0 < V) (hh : 0 < H) (hc : 1 ≤ C) (k : ℕ) (ε : ℝ) :
+    0 < largeBudget k R V H ξ ε C := by
   have hp := max_pos
+  have hn := needed_pos hr hv
   have hk := peakCost_pos k
   have := zero_lt_one.trans_le hc
   unfold largeBudget secondWeight
@@ -43,13 +44,14 @@ theorem largeBudget_pos (hr : 0 < R) (hh : 0 < H) (hc : 1 ≤ C) (k : ℕ) (ε :
 theorem budget_product (U : Fitted k L q R S V H ξ)
     (hd : 1 ≤ (d:ℝ)) (hc : 1 ≤ C) (ε : ℝ) :
     pathCost (numSteps R H d) * (3*H)^8 / R^(numSteps R H d) * R^8 *
-      (secondWeight k R * ((3*H)^8 / min R d * loss R ε C d)) ≤
-      R^8 * largeBudget k R H ε C := by
+      (secondWeight k R * ((3*H)^8 / min R d * loss R V ε C d)) ≤
+      R^8 * largeBudget k R V H ξ ε C := by
   have hr := U.pos
   have hh := U.hp
   have hp := zero_lt_one.trans_le hd
-  have hl := low_pos hr d
-  have hw := loss_nonneg hr hc ε d
+  have hl := low_pos (V:=V) hr d
+  have hn := needed_pos hr U.vp
+  have hw := loss_nonneg V hr hc ε d
   have hs : 0 ≤ secondWeight k R := by unfold secondWeight; positivity
   have hm := max_pos
   have hc' := zero_lt_one.trans_le hc
@@ -60,7 +62,7 @@ theorem budget_product (U : Fitted k L q R S V H ξ)
     (mul_le_mul_of_nonneg_right (cost_le (length6 _ _ _)) (by positivity)) (by positivity))
     (by positivity)) (by positivity)).trans_eq ?_
   unfold loss
-  ring
+  field_simp
 
 
 variable (D₀ : Data q) (hl : Labels D₀.primes R q) (hd : d ∣ q)
@@ -69,11 +71,11 @@ variable [NeZero d]
 
 theorem large_sum (U : Fitted k L q R S V H ξ) (hR : threshold 6 < R)
     (hd : d ∣ q) (hp : 1 ≤ (d:ℝ)) (hc : 1 ≤ C) (ε : ℝ) :
-    (∑ t : Lists D₀, largeTerm (walkOf D₀ hl t) k R H ε C d) ≤
-      R^8 * largeBudget k R H ε C := by
+    (∑ t : Lists D₀, largeTerm (walkOf D₀ hl t) k R V H ε C d) ≤
+      R^8 * largeBudget k R V H ξ ε C := by
   have hr := U.pos
   have hh := U.hp
-  have hw := loss_nonneg hr hc ε d
+  have hw := loss_nonneg V hr hc ε d
   have hs : 0 ≤ secondWeight k R := by unfold secondWeight; positivity
   have := zero_lt_one.trans_le hp
   have ha := countA D₀ hl hd (length6 R H d) (feasible U hR hp)

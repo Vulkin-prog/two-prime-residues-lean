@@ -10,6 +10,8 @@ The targets are the prime-pair asymptotic in every reduced class outside a commo
 
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2. No Palomar submission has been made for this work.
 
+The local estimate in Theorem 2.1 holds with the same saving for `q ≥ R^(50/3) V^16`, hence uniformly for `q ≥ R^(566/33)` instead of `q ≥ R^18`. There is no upper bound on q.
+
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
 ## Build

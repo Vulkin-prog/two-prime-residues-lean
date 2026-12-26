@@ -48,7 +48,7 @@ theorem short_placed (U : Fitted k L q R S V H ξ) (hl : Labels D₀.primes R q)
 theorem placed_bound [NeZero q] (U : Fitted k L q R S V H ξ)
     (hT : 8*(2*span k+3) ≤ R^(2/3:ℝ)) (hR : threshold 6 < R)
     (hr : (16*(blockCost (width (k+2)))^4)^2 ≤ R)
-    (P : Selection q R ξ C T) (ha : 35*ξ ≤ 16*η)
+    (P : Selection q R V ξ C T) (ha : 38*ξ ≤ 16*η)
     (hl : Labels D₀.primes R q) (h : Placed D₀ k L a b) (hs : Supported D₀ α β) :
     ∑ t, ‖bilinear D₀ α β t‖ ≤ largeFactor k C ξ * q * S^2 * saving R V η := by
   have hh := zero_lt_one.trans_le (factor_one P.cost U.small k)
