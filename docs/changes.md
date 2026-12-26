@@ -107,6 +107,20 @@ eighth moment over both free frequencies and all units bounded by
 frequencies other than their size. The next step is to reassemble the
 eight edges and count the six constrained frequencies.
 
+## §6. The complete path identity with errors
+
+The expansion starts from the actual real entries of the crossed matrix.
+An equivalence of finite types separates the eight prime labels from the
+column choices. A cyclic change of index groups the two tests of each
+column. It is reversed after the first finite transform. The resulting
+edge functions use the neighbours in crossed order. The coefficient on
+each path has norm at most `peakCost(k)^8 / V^16`. The errors in the first
+and second expansions are at most `firstCost(k)/R^51` and
+`secondCost(k)/R^52` per list and unit. Even after summing and averaging
+with the original normalisation, the combined error is Oₖ(R⁻⁴³).
+Both expansions are finite. They give a direct path to §8 without any
+interchange of infinite sums.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

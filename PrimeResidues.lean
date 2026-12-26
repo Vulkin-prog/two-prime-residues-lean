@@ -93,3 +93,17 @@ public import PrimeResidues.EdgeMoments
 public import PrimeResidues.FreePair
 public import PrimeResidues.BudgetSix
 public import PrimeResidues.FreeEighth
+public import PrimeResidues.SeparateLabels
+public import PrimeResidues.RowExpansion
+public import PrimeResidues.CyclicPrimes
+public import PrimeResidues.CycleSum
+public import PrimeResidues.EightErrors
+public import PrimeResidues.ShortColumn
+public import PrimeResidues.FirstError
+public import PrimeResidues.CyclicPhases
+public import PrimeResidues.CyclicTransform
+public import PrimeResidues.FirstPath
+public import PrimeResidues.PathAmplitude
+public import PrimeResidues.SecondError
+public import PrimeResidues.UnitCorrelations
+public import PrimeResidues.DistinctPaths

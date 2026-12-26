@@ -74,4 +74,11 @@ respective second moments. `eighth` gives (eighth) for the retained band.
 using `Moving.moving_six`. The numerical size condition in `free_eighth`
 ensures the availability of the sixth moment.
 
+§6, (path). `Smooth.distinct_fixed` and `row_fixed` open the actual
+matrix. `Walk.at_walk`, `Walk.short_product` and `Walk.first_path` give
+the exact identities. `Walk.amp_bound` controls the coefficient.
+`Walk.path_error` and `trace_bound` (in `DistinctPaths.lean`) give the
+quantitative reduction. The right side uses `Walk.total`, the sum of
+the norms of the unit correlations on the retained band.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
