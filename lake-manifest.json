@@ -3,6 +3,18 @@
   "packagesDir": ".lake/packages",
   "packages": [
     {
+      "url": "https://github.com/Vulkin-prog/kloosterman-numerators-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "10eb0438cc093ea16e70c6c03ead90046f72bcfa",
+      "name": "KloostermanNumerators",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "10eb0438cc093ea16e70c6c03ead90046f72bcfa",
+      "inherited": false,
+      "configFile": "lakefile.toml"
+    },
+    {
       "url": "https://github.com/Vulkin-prog/prime-variance-lean.git",
       "type": "git",
       "subDir": null,

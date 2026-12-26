@@ -65,3 +65,8 @@ public import PrimeResidues.CrossedProduct
 public import PrimeResidues.CrossingIdentity
 public import PrimeResidues.Linearized
 public import PrimeResidues.TraceReduction
+public import PrimeResidues.Cutoff
+public import PrimeResidues.ShortTransform
+public import PrimeResidues.TransformDecay
+public import PrimeResidues.Representatives
+public import PrimeResidues.TransformTail

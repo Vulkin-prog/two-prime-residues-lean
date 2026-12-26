@@ -48,4 +48,8 @@ For the matrix (B) itself, [ShortProgressions.lean](../PrimeResidues/ShortProgre
 
 For (CS), [UnitCrossing.lean](../PrimeResidues/UnitCrossing.lean) · `unique_cross` and `cross_box` implement the exact change of variables. [CrossingIdentity.lean](../PrimeResidues/CrossingIdentity.lean) · `crossing_identity` verifies the conjugations. [CrossedMean.lean](../PrimeResidues/CrossedMean.lean) · `crossed_mean` uses the actual fibre sizes and restores the diagonal. [TraceReduction.lean](../PrimeResidues/TraceReduction.lean) · `cauchy`, `bilinear_sq` and `reduction` supply the signed trace reduction for the full centred sum.
 
+## Section 6 · translated cutoffs
+
+[Cutoff.lean](../PrimeResidues/Cutoff.lean) · `Smooth.plateau_real` and `Smooth.shift_avg` describe the window. [ShortTransform.lean](../PrimeResidues/ShortTransform.lean) · `Smooth.transform_eq` evaluates its transform. [TransformTail.lean](../PrimeResidues/TransformTail.lean) · `Smooth.tail_sum` bounds the full discarded sum over centred representatives modulo qd.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.

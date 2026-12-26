@@ -12,6 +12,11 @@ name = "PrimeVariance"
 git = "https://github.com/Vulkin-prog/prime-variance-lean.git"
 rev = "ee507c1dca1c2d8ad825ade691d9069d1abea1ce"
 
+[[require]]
+name = "KloostermanNumerators"
+git = "https://github.com/Vulkin-prog/kloosterman-numerators-lean.git"
+rev = "10eb0438cc093ea16e70c6c03ead90046f72bcfa"
+
 [[lean_lib]]
 name = "PrimeResidues"
 leanOptions = { autoImplicit = false }

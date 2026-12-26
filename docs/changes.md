@@ -62,6 +62,10 @@ The two cutoffs can be arbitrary real weights of size at most C, supported on fi
 
 The crossing works directly in ℤ/qℤ, including nonunits and the one-element ring. The squared norm is expanded before summing over the common parameter. A real and imaginary decomposition and two finite Cauchy inequalities give the trace power bound for the quadratic forms. This proves the reduction (CS)–(need) without estimating individual signed cycles by their absolute values. In `Repeats.reduction` the parameter Y denotes the desired final dimensionless loss. It suffices that Y² ≥ 1/R and that Y¹⁶ dominate 2|𝒟| plus the explicit repeated-cycle error. The multiplier is then a constant times qSR. Proving the required estimate for 𝒟 is a separate task.
 
+## Finite smoothing for §6
+
+For sequences on the integers, take a cutoff whose square is an interval indicator convolved k times with a uniform discrete interval of length L = ⌈qS⌉. It equals one throughout any chosen translate of the original interval, even at both endpoints. Its transform is the product of the transform of the expanded interval and the kth power of a geometric average. The sum of the tails is independent of the size of the cofactor q after normalization. Two powers of the geometric average pay for summation over all discarded frequencies. This finite replacement is designed for the proof of Theorem 2.1 and does not assert equality with the smooth weights in v1. The proof uses the chord estimate in the pinned KloostermanNumerators library.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
