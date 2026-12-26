@@ -9,7 +9,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | Open |
 | 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Lemma 3.1 proved. Lemma 3.2 open. |
 | 4 | A short sum of reciprocals with a moving origin | `lem:six` | Proved |
-| 5 | An eighth power and the repeated indices | `lem:repeat` | Open |
+| 5 | An eighth power and the repeated indices | `lem:repeat` | Proved |
 | 6 | Transforming one set of variables | Supporting argument | Open |
 | 7 | Counting frequencies with a prescribed sum | `lem:det` | Proved |
 | 8 | Combining the two conductor ranges | Supporting argument | Open |
@@ -44,4 +44,6 @@ For the separate auxiliary modulus in §7, [SelectedDivisor.lean](../PrimeResidu
 
 In `Residues.Repeats`, [EightEdges.lean](../PrimeResidues/EightEdges.lean) · `trace_eight` expands the trace. [RepeatError.lean](../PrimeResidues/RepeatError.lean) · `overlap_le` and `accounting` bound multiple repetitions. [DiagonalProduct.lean](../PrimeResidues/DiagonalProduct.lean) · `meet_gap` and [ShortSide.lean](../PrimeResidues/ShortSide.lean) · `signed_le` retain signs for the remaining coincidences. [TraceSquares.lean](../PrimeResidues/TraceSquares.lean) · `combined` interpolates the even traces. [RepeatBound.lean](../PrimeResidues/RepeatBound.lean) · `at_point` and `average` complete the estimate under `Control`.
 
-Lemmas 3.1, 4.1 and 7.1 are proved. The repeated-cycle estimate has been verified for symmetric block matrices with absolute row bounds. The arithmetic specialisation and the other numbered statements are pending.
+For the matrix (B) itself, [ShortProgressions.lean](../PrimeResidues/ShortProgressions.lean) · `kernel_row` controls repetitions in one progression. [CrossedMatrix.lean](../PrimeResidues/CrossedMatrix.lean) · `Data.crossed` and `Data.deleted` are the two versions of the matrix. [CrossedRows.lean](../PrimeResidues/CrossedRows.lean) · `local_crossed` and [RepeatedLabels.lean](../PrimeResidues/RepeatedLabels.lean) · `control` verify all hypotheses. `lemma_5_1` compares `traceMean` to `distinctMean` over the actual units of the modulus.
+
+Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.

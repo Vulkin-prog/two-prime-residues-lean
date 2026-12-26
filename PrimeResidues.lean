@@ -52,3 +52,7 @@ public import PrimeResidues.DiagonalProduct
 public import PrimeResidues.TraceSquares
 public import PrimeResidues.ShortSide
 public import PrimeResidues.RepeatBound
+public import PrimeResidues.ShortProgressions
+public import PrimeResidues.CrossedMatrix
+public import PrimeResidues.CrossedRows
+public import PrimeResidues.RepeatedLabels

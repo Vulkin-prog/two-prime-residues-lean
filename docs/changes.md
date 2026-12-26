@@ -54,7 +54,11 @@ For real symmetric block matrices with zero diagonal blocks, at most KR labels, 
 
 The argument counts two different pair equalities by recovering two omitted coordinates of the label list. A single coincidence is kept signed, then expressed as a sum of traces of diagonal compressions. The longer segment has length four, five or six. Two applications of the nonnegativity of a sum of squares give a²(T₄ + T₆) ≤ a³ T₂ + T₈ for 0 ≤ a ≤ 1 and Tⱼ = tr(Bʲ). Taking a = 16 K⁴/√R absorbs the term in T₈. No spectral decomposition is needed.
 
-Lemmas 3.1, 4.1 and 7.1 are proved. The repeated-cycle estimate has been verified for symmetric block matrices with absolute row bounds. The arithmetic specialisation and the other numbered statements are pending.
+## Lemma 5.1 · arithmetic specialisation
+
+The two cutoffs can be arbitrary real weights of size at most C, supported on finite sets of diameter at most CqR for any fixed C ≥ 1. This includes the paper's weights, for which S ≤ R. In one progression modulo q the whole set has at most 3CR representatives and one matching residue modulo a label prime has at most 3C. The absolute row mass of the centred kernel is at most 9C, so K = 81 C⁶ suffices simultaneously for all the matrix bounds. The arithmetic result uses the actual crossed coefficients, the deleted diagonal, the trace divided by q and the signed sum over all lists with eight distinct labels. The smoothness used later for the transforms is separate.
+
+Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 
