@@ -56,3 +56,12 @@ public import PrimeResidues.ShortProgressions
 public import PrimeResidues.CrossedMatrix
 public import PrimeResidues.CrossedRows
 public import PrimeResidues.RepeatedLabels
+public import PrimeResidues.QuadSquare
+public import PrimeResidues.QuadMean
+public import PrimeResidues.ComplexForm
+public import PrimeResidues.CrossedMean
+public import PrimeResidues.UnitCrossing
+public import PrimeResidues.CrossedProduct
+public import PrimeResidues.CrossingIdentity
+public import PrimeResidues.Linearized
+public import PrimeResidues.TraceReduction

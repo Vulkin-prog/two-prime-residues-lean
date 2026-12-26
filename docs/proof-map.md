@@ -46,4 +46,6 @@ In `Residues.Repeats`, [EightEdges.lean](../PrimeResidues/EightEdges.lean) · `t
 
 For the matrix (B) itself, [ShortProgressions.lean](../PrimeResidues/ShortProgressions.lean) · `kernel_row` controls repetitions in one progression. [CrossedMatrix.lean](../PrimeResidues/CrossedMatrix.lean) · `Data.crossed` and `Data.deleted` are the two versions of the matrix. [CrossedRows.lean](../PrimeResidues/CrossedRows.lean) · `local_crossed` and [RepeatedLabels.lean](../PrimeResidues/RepeatedLabels.lean) · `control` verify all hypotheses. `lemma_5_1` compares `traceMean` to `distinctMean` over the actual units of the modulus.
 
+For (CS), [UnitCrossing.lean](../PrimeResidues/UnitCrossing.lean) · `unique_cross` and `cross_box` implement the exact change of variables. [CrossingIdentity.lean](../PrimeResidues/CrossingIdentity.lean) · `crossing_identity` verifies the conjugations. [CrossedMean.lean](../PrimeResidues/CrossedMean.lean) · `crossed_mean` uses the actual fibre sizes and restores the diagonal. [TraceReduction.lean](../PrimeResidues/TraceReduction.lean) · `cauchy`, `bilinear_sq` and `reduction` supply the signed trace reduction for the full centred sum.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.

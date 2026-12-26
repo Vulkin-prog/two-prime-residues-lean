@@ -58,6 +58,10 @@ The argument counts two different pair equalities by recovering two omitted coor
 
 The two cutoffs can be arbitrary real weights of size at most C, supported on finite sets of diameter at most CqR for any fixed C ≥ 1. This includes the paper's weights, for which S ≤ R. In one progression modulo q the whole set has at most 3CR representatives and one matching residue modulo a label prime has at most 3C. The absolute row mass of the centred kernel is at most 9C, so K = 81 C⁶ suffices simultaneously for all the matrix bounds. The arithmetic result uses the actual crossed coefficients, the deleted diagonal, the trace divided by q and the signed sum over all lists with eight distinct labels. The smoothness used later for the transforms is separate.
 
+## Section 5 · exact reduction to eight distinct labels
+
+The crossing works directly in ℤ/qℤ, including nonunits and the one-element ring. The squared norm is expanded before summing over the common parameter. A real and imaginary decomposition and two finite Cauchy inequalities give the trace power bound for the quadratic forms. This proves the reduction (CS)–(need) without estimating individual signed cycles by their absolute values. In `Repeats.reduction` the parameter Y denotes the desired final dimensionless loss. It suffices that Y² ≥ 1/R and that Y¹⁶ dominate 2|𝒟| plus the explicit repeated-cycle error. The multiplier is then a constant times qSR. Proving the required estimate for 𝒟 is a separate task.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
