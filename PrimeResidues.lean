@@ -178,3 +178,6 @@ public import PrimeResidues.CornerCount
 public import PrimeResidues.CornerPrice
 public import PrimeResidues.GridTransfer
 public import PrimeResidues.GridPower
+public import PrimeResidues.PrimeOrthogonality
+public import PrimeResidues.MissingPrimes
+public import PrimeResidues.InitialRange

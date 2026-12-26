@@ -291,6 +291,10 @@ For 1 ≤ k ≤ min(M,N), a fixed-rectangle bound R on the sum of absolute error
 
 On a dyadic interval k = floor(L^A) suffices for precision A, given fixed-rectangle precision 3A. For an initial interval use floor(L^(A+1)) and 3A+2. The maximum over all cuts is realized, since the finite set of pairs has only finitely many subsets.
 
+## Equation (small). All product cuts and all initial moduli
+
+Combining the last two estimates gives the initial-range conclusion with D = 3A+1 for any A > 0. Both sides need only exceed or equal √X. This time the class, the endpoints and the product cutoff can all vary with the modulus. The result uses exact cancellation of the principal character. Changing level and removing one prime costs at most 1 + ω(q) on either side, also when the removed prime divides the modulus.
+
 Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
