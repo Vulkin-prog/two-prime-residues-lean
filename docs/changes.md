@@ -303,7 +303,17 @@ The exact split by the Chinese remainder theorem takes place before any absolute
 
 No compatibility between classes chosen at different moduli is needed. The second piece is bounded by 100 times the left side of (ls) at level 2Q/R.
 
-Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.
+## Proposition 2.2. A larger eligible range and an explicit logarithmic threshold
+
+For every A, ε > 0 any C > 144 A works in U = V^(33+ε) (log X)^C. Both sides can be as short as √X, subject to MN = X². The fixed-power endpoint P = Q^γ/2 is allowed for every 0 < γ ≤ 33/599, including γ = 1/19. More generally the sufficient condition when U < P is
+
+    P · P^(50/3) · V^16 ≤ Q/2.
+
+Here Q can be any positive real and V any real at least one with Q/V ≤ min(M,N). The conclusion can be empty, particularly far outside the original range.
+
+To see the logarithmic exponent, let B = 3A. Choose θ below 1/48 with (33+ε)θ ≥ 33/48 and Cθ ≥ B. Apply the local theorem with η = 1/48−θ. On R = 2^i U its saving is bounded by 2^(−iθ) (log X)^(−B). Summing this geometric progression avoids an extra logarithm. The cofactor term uses (ls) at precision B+1 on at most 3 log X blocks. The power 33/599 comes from adding one to the uniform cofactor exponent 566/33 and taking the reciprocal.
+
+Theorem 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. The three statements in Section 1 remain open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

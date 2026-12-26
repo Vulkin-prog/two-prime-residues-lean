@@ -171,4 +171,8 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `Transfer.split_rectangle` is the exact sum of (piece1) and (piece2), with both prime sets pruned at t only in the second term. `LocalToPrime` matches (piece1) to the bilinear operator over integers. `CommonPartition` splits the prime ranges, `PrimeBlock` handles the weight 1/(t−1), and `Transfer.recovered` and `Transfer.block_estimate` in `RecoveredRectangle` give the two bounds for all allowed cofactors.
 
-Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.
+## Proposition 2.2. Complete statement
+
+`Transfer.good` is exactly the family defined by a prime of multiplicity one in the designated interval, as shown by `mem_good`. `DyadicCover` and `GoodFactor` use a positive cover of the sum over that family. `SavingExponent` and `ThresholdControl` check all parameter restrictions. `Transfer.fixed_good` in `GoodSum` supplies the bound for a common rectangle. `GoodRange` applies the grid to give `Transfer.full_good` and `Transfer.power_good`, then `Transfer.proposition_2_2` with the published parameters.
+
+Theorem 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. The three statements in Section 1 remain open.

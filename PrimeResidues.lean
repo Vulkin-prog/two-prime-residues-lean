@@ -186,3 +186,9 @@ public import PrimeResidues.LocalToPrime
 public import PrimeResidues.CommonPartition
 public import PrimeResidues.PrimeBlock
 public import PrimeResidues.RecoveredRectangle
+public import PrimeResidues.DyadicCover
+public import PrimeResidues.GoodFactor
+public import PrimeResidues.SavingExponent
+public import PrimeResidues.ThresholdControl
+public import PrimeResidues.GoodSum
+public import PrimeResidues.GoodRange
