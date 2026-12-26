@@ -29,3 +29,8 @@ https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af5
 Copyright 2026 Steve Hubbard. Includes code by the PrimeNumberTheoremAnd contributors.
 Apache License 2.0. Original attributions and port notes in that dependency at
 https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155/THIRD_PARTY/goldbach-lean
+
+The comparison scripts and manual workflow adapt the checks developed for
+https://github.com/Vulkin-prog/conductor-cutoffs-lean/tree/2295b9417c0064df37517d645bb18add798ca964
+and for the earlier KloostermanNumerators project, under Apache-2.0.
+These utilities are independent of the mathematical proof dependencies.

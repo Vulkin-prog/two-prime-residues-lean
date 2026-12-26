@@ -1,7 +1,9 @@
 # Proof map for residues
 
+[Independent comparison](statements.md) · [Overview](../README.md)
+
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25660704).
-The entries below match both the original and the strengthened statements.
+This map covers the original statements and their strengthened forms.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |

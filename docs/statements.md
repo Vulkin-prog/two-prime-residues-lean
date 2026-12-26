@@ -1,0 +1,62 @@
+# Independent comparison of the statements
+
+[Article and library map](proof-map.md) · [Proof changes](changes.md) · [Configuration](../comparator.json)
+
+Each comparison name starts with `TwoPrimes`. Its library counterpart
+starts with `Residues` and has the same suffix. The first column leads to
+the standalone statement, the third to the application of the proof and
+the fourth to the theorem in the library. Every numbered result in the
+first edition has its own comparison target.
+
+| Statement | Result | Derivation | Library |
+| --- | --- | --- | --- |
+| [TwoPrimes.PrimePairs.E_one](../ResiduesChallenge.lean#L122) | The discrepancy at modulus one vanishes. | [proof](../ResiduesSolution.lean#L59) | [PrimeDiscrepancy](../PrimeResidues/PrimeDiscrepancy.lean#L75) |
+| [TwoPrimes.Density.theorem_1_1](../ResiduesChallenge.lean#L165) | Theorem 1.1, including both strict percentages, with one common threshold. | [proof](../ResiduesSolution.lean#L103) | [DensityConstants](../PrimeResidues/DensityConstants.lean#L77) |
+| [TwoPrimes.Density.exceptions](../ResiduesChallenge.lean#L172) | The order bound holds for every V at least one. | [proof](../ResiduesSolution.lean#L111) | [ExceptionalSet](../PrimeResidues/ExceptionalSet.lean#L80) |
+| [TwoPrimes.Density.power_proportion](../ResiduesChallenge.lean#L176) | Lower bound on the proportion at a general power shortening. | [proof](../ResiduesSolution.lean#L116) | [DensityConstants](../PrimeResidues/DensityConstants.lean#L27) |
+| [TwoPrimes.Density.numerical](../ResiduesChallenge.lean#L180) | More than 99.13% and 40.09% respectively at the two specified powers. | [proof](../ResiduesSolution.lean#L121) | [DensityConstants](../PrimeResidues/DensityConstants.lean#L59) |
+| [TwoPrimes.Products.abstract_full](../ResiduesChallenge.lean#L223) | The relative estimate in the abstract for primes up to the modulus. | [proof](../ResiduesSolution.lean#L165) | [PrimeAsymptotic](../PrimeResidues/PrimeAsymptotic.lean#L76) |
+| [TwoPrimes.Products.abstract_log](../ResiduesChallenge.lean#L228) | The same estimate for every fixed logarithmic shortening. | [proof](../ResiduesSolution.lean#L171) | [PrimeAsymptotic](../PrimeResidues/PrimeAsymptotic.lean#L66) |
+| [TwoPrimes.Products.both](../ResiduesChallenge.lean#L233) | The common exceptional set also works for the upper intervals specified in profile. | [proof](../ResiduesSolution.lean#L177) | [PrimeAsymptotic](../PrimeResidues/PrimeAsymptotic.lean#L40) |
+| [TwoPrimes.Products.abstract_powers](../ResiduesChallenge.lean#L239) | Relative asymptotic and distinct factors for more than 99.13% and 40.09% respectively. | [proof](../ResiduesSolution.lean#L184) | [PowerShortenings](../PrimeResidues/PowerShortenings.lean#L61) |
+| [TwoPrimes.Products.power_result](../ResiduesChallenge.lean#L244) | The corresponding sufficient condition for any fixed power in (0,1/599). | [proof](../ResiduesSolution.lean#L190) | [PowerShortenings](../PrimeResidues/PowerShortenings.lean#L53) |
+| [TwoPrimes.Products.finite_accuracy](../ResiduesChallenge.lean#L248) | Explicit loss for passing to ordinary prime counts and optionally removing the diagonal. | [proof](../ResiduesSolution.lean#L195) | [DiagonalTiles](../PrimeResidues/DiagonalTiles.lean#L76) |
+| [TwoPrimes.Aggregate.theorem_1_2](../ResiduesChallenge.lean#L261) | Theorem 1.2, both cumulative and dyadic estimates in the original range. | [proof](../ResiduesSolution.lean#L209) | [AggregateTheorem](../PrimeResidues/AggregateTheorem.lean#L60) |
+| [TwoPrimes.Aggregate.aggregate_strong](../ResiduesChallenge.lean#L269) | Extension up to any fixed exponent below 4/3. There is no lower cutoff on Q. | [proof](../ResiduesSolution.lean#L218) | [AggregateTheorem](../PrimeResidues/AggregateTheorem.lean#L44) |
+| [TwoPrimes.Strip.mem_strip](../ResiduesChallenge.lean#L291) | Intrinsic characterization of the band. | [proof](../ResiduesSolution.lean#L241) | [StripProducts](../PrimeResidues/StripProducts.lean#L63) |
+| [TwoPrimes.Strip.times_inj](../ResiduesChallenge.lean#L295) | The smaller prime is determined by the product when M ≤ X. | [proof](../ResiduesSolution.lean#L246) | [StripProducts](../PrimeResidues/StripProducts.lean#L83) |
+| [TwoPrimes.Strip.standard_delta](../ResiduesChallenge.lean#L301) | The summand has the usual congruence and coprimality indicators. | [proof](../ResiduesSolution.lean#L253) | [MovingEndpoint](../PrimeResidues/MovingEndpoint.lean#L37) |
+| [TwoPrimes.Strip.corollary_1_3](../ResiduesChallenge.lean#L317) | Corollary 1.3, both size estimates and the aggregate discrepancy. | [proof](../ResiduesSolution.lean#L270) | [StripAggregate](../PrimeResidues/StripAggregate.lean#L122) |
+| [TwoPrimes.Strip.strip_strong](../ResiduesChallenge.lean#L324) | Simultaneous extension in width W and level parameter B. | [proof](../ResiduesSolution.lean#L278) | [StripAggregate](../PrimeResidues/StripAggregate.lean#L110) |
+| [TwoPrimes.Products.abstract_aggregate](../ResiduesChallenge.lean#L346) | Sum of all maximal errors at level X exp(o(√log X)), relative to X²/(log X)². | [proof](../ResiduesSolution.lean#L301) | [SmallLevels](../PrimeResidues/SmallLevels.lean#L63) |
+| [TwoPrimes.Products.aggregate_pi](../ResiduesChallenge.lean#L349) | The same little-o estimate relative to the square of the prime count. | [proof](../ResiduesSolution.lean#L305) | [SmallLevels](../PrimeResidues/SmallLevels.lean#L78) |
+| [TwoPrimes.Products.weighted](../ResiduesChallenge.lean#L352) | The weighted estimate after Theorem 1.2, with extended level range. | [proof](../ResiduesSolution.lean#L309) | [WeightedAggregate](../PrimeResidues/WeightedAggregate.lean#L42) |
+| [TwoPrimes.Products.strip_example](../ResiduesChallenge.lean#L357) | The saving (log X) to the power −1/12 from the example in Section 1. | [proof](../ResiduesSolution.lean#L315) | [StripExample](../PrimeResidues/StripExample.lean#L66) |
+| [TwoPrimes.Products.strip_rates](../ResiduesChallenge.lean#L362) | The band estimate with level and width parameters given by powers of log X. | [proof](../ResiduesSolution.lean#L321) | [StripExample](../PrimeResidues/StripExample.lean#L39) |
+| [TwoPrimes.Conductors.theorem_2_1](../ResiduesChallenge.lean#L388) | Theorem 2.1 in its original range, with no upper bound on q. | [proof](../ResiduesSolution.lean#L348) | [LocalPower](../PrimeResidues/LocalPower.lean#L90) |
+| [TwoPrimes.Conductors.supported_intervals](../ResiduesChallenge.lean#L394) | Theorem 2.1 with the two supports and both systems of classes written explicitly. | [proof](../ResiduesSolution.lean#L358) | [LocalPower](../PrimeResidues/LocalPower.lean#L99) |
+| [TwoPrimes.Conductors.local_strong](../ResiduesChallenge.lean#L406) | The same estimate with the V-dependent cofactor threshold. | [proof](../ResiduesSolution.lean#L371) | [LocalPower](../PrimeResidues/LocalPower.lean#L51) |
+| [TwoPrimes.Conductors.uniform_strong](../ResiduesChallenge.lean#L412) | The uniform sufficient threshold R^(566/33). | [proof](../ResiduesSolution.lean#L381) | [LocalPower](../PrimeResidues/LocalPower.lean#L80) |
+| [TwoPrimes.Transfer.mem_good](../ResiduesChallenge.lean#L424) | The precise factorization condition for membership. | [proof](../ResiduesSolution.lean#L397) | [GoodFactor](../PrimeResidues/GoodFactor.lean#L29) |
+| [TwoPrimes.Transfer.proposition_2_2](../ResiduesChallenge.lean#L432) | Proposition 2.2, with the original endpoints and size conditions. | [proof](../ResiduesSolution.lean#L406) | [GoodRange](../PrimeResidues/GoodRange.lean#L90) |
+| [TwoPrimes.Transfer.full_good](../ResiduesChallenge.lean#L438) | The bound with flexible upper cutoff, C greater than 144A and no ordering of the lengths. | [proof](../ResiduesSolution.lean#L413) | [GoodRange](../PrimeResidues/GoodRange.lean#L26) |
+| [TwoPrimes.Transfer.power_good](../ResiduesChallenge.lean#L444) | A sufficient power cutoff with exponent up to 33/599. | [proof](../ResiduesSolution.lean#L420) | [GoodRange](../PrimeResidues/GoodRange.lean#L69) |
+| [TwoPrimes.Distribution.lemma_2_3](../ResiduesChallenge.lean#L463) | Lemma 2.3 with explicit sufficient logarithmic loss. | [proof](../ResiduesSolution.lean#L440) | [SieveLevel](../PrimeResidues/SieveLevel.lean#L75) |
+| [TwoPrimes.Distribution.twists_strong](../ResiduesChallenge.lean#L469) | Two-term version through Z = X². | [proof](../ResiduesSolution.lean#L447) | [SieveLevel](../PrimeResidues/SieveLevel.lean#L28) |
+| [TwoPrimes.Distribution.small_moduli](../ResiduesChallenge.lean#L476) | Arbitrary logarithmic saving for the full discrepancy in the initial interval of moduli. | [proof](../ResiduesSolution.lean#L455) | [InitialRange](../PrimeResidues/InitialRange.lean#L62) |
+| [TwoPrimes.Omitted.lemma_3_1](../ResiduesChallenge.lean#L483) | Lemma 3.1, both inequalities for the omitted moduli. | [proof](../ResiduesSolution.lean#L463) | [BadMass](../PrimeResidues/BadMass.lean#L90) |
+| [TwoPrimes.Omitted.mass_bad](../ResiduesChallenge.lean#L488) | General bound for the reciprocal-totient mass of omitted moduli. | [proof](../ResiduesSolution.lean#L469) | [BadMass](../PrimeResidues/BadMass.lean#L38) |
+| [TwoPrimes.Sieve.dyadic_phi](../ResiduesChallenge.lean#L493) | An absolute bound for the sum of reciprocal totients over a dyad. | [proof](../ResiduesSolution.lean#L475) | [AbsoluteWeight](../PrimeResidues/AbsoluteWeight.lean#L50) |
+| [TwoPrimes.PrimePairs.subset_range](../ResiduesChallenge.lean#L500) | Effective majorant for the signed error on any subset of the prime rectangle. | [proof](../ResiduesSolution.lean#L483) | [PlateRange](../PrimeResidues/PlateRange.lean#L34) |
+| [TwoPrimes.PrimePairs.lemma_3_2](../ResiduesChallenge.lean#L507) | Lemma 3.2, upper bound at each individual modulus in the paper. | [proof](../ResiduesSolution.lean#L491) | [IndividualPlate](../PrimeResidues/IndividualPlate.lean#L71) |
+| [TwoPrimes.PrimePairs.plate_strong](../ResiduesChallenge.lean#L512) | Extension to the full range where both lengths and the modulus are at most X^a for fixed a below 4/3. | [proof](../ResiduesSolution.lean#L497) | [IndividualPlate](../PrimeResidues/IndividualPlate.lean#L30) |
+| [TwoPrimes.Density.mass_limit](../ResiduesChallenge.lean#L535) | Limit of the reciprocal sum of the primes in a fixed power window. | [proof](../ResiduesSolution.lean#L521) | [PrimeMassLimit](../PrimeResidues/PrimeMassLimit.lean#L45) |
+| [TwoPrimes.Density.signed_truncation](../ResiduesChallenge.lean#L538) | Finite signed truncation estimate with explicit rounding cost. | [proof](../ResiduesSolution.lean#L525) | [TruncatedSieve](../PrimeResidues/TruncatedSieve.lean#L58) |
+| [TwoPrimes.Density.finite_bad](../ResiduesChallenge.lean#L542) | Bound including repeated prime factors for every even truncation order. | [proof](../ResiduesSolution.lean#L530) | [SquareError](../PrimeResidues/SquareError.lean#L83) |
+| [TwoPrimes.Moving.peak_le](../ResiduesChallenge.lean#L580) | The prefix maximum also controls the intervals in the paper. | [proof](../ResiduesSolution.lean#L569) | [IntegerWindows](../PrimeResidues/IntegerWindows.lean#L90) |
+| [TwoPrimes.Moving.lemma_4_1](../ResiduesChallenge.lean#L584) | Lemma 4.1 on the units for a product of two distinct primes. | [proof](../ResiduesSolution.lean#L574) | [SixthMoment](../PrimeResidues/SixthMoment.lean#L63) |
+| [TwoPrimes.Moving.six_strong](../ResiduesChallenge.lean#L591) | Extended range from R^(2/3), all residues, arbitrary origins and one logarithmic factor. | [proof](../ResiduesSolution.lean#L582) | [SixthMoment](../PrimeResidues/SixthMoment.lean#L38) |
+| [TwoPrimes.Repeats.lemma_5_1](../ResiduesChallenge.lean#L634) | Lemma 5.1 for finite integer supports of bounded diameter and real cutoffs. | [proof](../ResiduesSolution.lean#L626) | [RepeatedLabels](../PrimeResidues/RepeatedLabels.lean#L64) |
+| [TwoPrimes.Frequencies.lemma_7_1](../ResiduesChallenge.lean#L672) | Lemma 7.1 with the divisor of the original modulus and no subpower factor. | [proof](../ResiduesSolution.lean#L665) | [PrescribedSum](../PrimeResidues/PrescribedSum.lean#L51) |
+| [TwoPrimes.Frequencies.path_strong](../ResiduesChallenge.lean#L680) | Arbitrary dimension and the modulus condition (RH)^m ≤ q. | [proof](../ResiduesSolution.lean#L674) | [ReverseLabels](../PrimeResidues/ReverseLabels.lean#L96) |
+| [TwoPrimes.Frequencies.normalized](../ResiduesChallenge.lean#L686) | Bound with arbitrary later-label dependence in the units. | [proof](../ResiduesSolution.lean#L681) | [TriangularCount](../PrimeResidues/TriangularCount.lean#L63) |

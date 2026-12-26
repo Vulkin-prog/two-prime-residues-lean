@@ -1,0 +1,137 @@
+version: v0.4
+project:
+  name: Products of two primes in every reduced class for almost all moduli
+  description: >-
+    Let l range over all integers in (Q, 2Q]. Fix A > 0. Outside a common
+    set of O_A(Q log log Q / log Q) exceptions, the number of ordered
+    pairs of primes up to l whose product lies in any given reduced class modulo l is π(l)²/φ(l), with
+    relative error at most (log l)^(−A). The same bound on the number of
+    exceptions, with a constant also depending on K, holds for primes at
+    most l/(log l)^K for any fixed K ≥ 0, with the corresponding main term.
+    We may require distinct primes. For more than 40.09% of all moduli,
+    every reduced class contains a product of two distinct primes in the
+    upper half of the interval ending at l^(1−1/1000). For primes on the
+    scale X the sum of maximal discrepancies through level X exp(o(√log X))
+    is o(π(X)²). The maximum allows the class, both intervals and a cutoff
+    on the product to vary with the modulus. The proof uses a centered
+    bilinear estimate for moduli qt with a varying prime t and a fixed
+    cofactor q, and a sixth moment of short reciprocal sums.
+  authors:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  responsible_maintainers:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11N13, 11N36, 11L05, 11L07]
+sources:
+  - title: Products of two primes in every reduced class for almost all moduli
+    authors:
+      - name: Brice Pouly
+        github: Vulkin-prog
+        orcid: "0009-0008-8491-2467"
+    id: https://doi.org/10.5281/zenodo.25660704
+    type: paper
+    relationship: formalizes
+    location: >-
+      First edition. Theorems 1.1, 1.2 and 2.1, Corollary 1.3, Proposition
+      2.2, Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1, and consequences in
+      the abstract and Section 1.
+    license: CC-BY-4.0
+    note: >-
+      The first edition gives more than 99% and 37% for the two power
+      shortenings. The formal development proves both and strengthens
+      the percentages. It replaces the auxiliary argument on omitted
+      moduli and uses a different treatment of repeated indices, prime
+      supports and the removal of equal factors. The paper's finite
+      Lean checks are credited separately in NOTICE.
+  - title: On the residues of products of prime numbers
+    authors: [P. Erdős, A. M. Odlyzko, A. Sárközy]
+    id: https://doi.org/10.1007/BF01848086
+    type: paper
+    relationship: background
+    note: Historical background for the residue problem.
+  - title: Products of primes in arithmetic progressions
+    authors: [K. Matomäki, J. Teräväinen]
+    id: https://doi.org/10.1515/crelle-2023-0096
+    type: paper
+    relationship: background
+    note: Results on the proportion of classes for a given modulus.
+  - title: Primes in arbitrary residue classes to moduli with prescribed divisors
+    authors: [Brice Pouly]
+    id: https://doi.org/10.5281/zenodo.25442357
+    type: paper
+    location: Theorem 1.3.
+    relationship: background
+    note: Earlier bilinear method. The proof here establishes its own local estimate.
+  - title: Primes in arbitrary residue classes for more than two fifths of the moduli just beyond the square root
+    authors: [Brice Pouly]
+    id: https://doi.org/10.5281/zenodo.25459713
+    type: paper
+    location: Proposition 2.2.
+    relationship: background
+    note: Previous variation of the local method.
+related_formalizations:
+  - id: https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+    relationship: builds-on
+    note: >-
+      Divisor and conductor estimates, Dirichlet characters and the large
+      sieve. No assertion on the zeros of Dirichlet L-functions is assumed.
+  - id: https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
+    relationship: builds-on
+    note: >-
+      Finite Fourier estimates and the Weil–Estermann bound on complete
+      Kloosterman sums. The proof uses the estimate including its gcd factor.
+  - id: https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155
+    relationship: builds-on
+    note: >-
+      The LeanLab port of GoldbachLean by Steve Hubbard and contributors
+      provides an unconditional Siegel–Walfisz bound for the von Mangoldt
+      function twisted by nonprincipal characters. The port retains the
+      original credits in THIRD_PARTY/goldbach-lean.
+  - id: https://github.com/Vulkin-prog/conductor-cutoffs-lean/tree/2295b9417c0064df37517d645bb18add798ca964
+    relationship: other
+    note: >-
+      The comparison scripts and preflight workflow are adapted from this
+      project. There is no mathematical dependency on the cutoff estimates.
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      models: [OpenAI GPT-6]
+      tool_setup: Lean 4.37.1 and Mathlib v4.37.1 at 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+      prompting_notes: >-
+        Brice Pouly requested a complete formalization with one public
+        entry, reuse of available libraries and a record of changes.
+        The agent developed and checked proofs, adapted existing code
+        and prepared statements, documentation, tests and metadata.
+  notes: >-
+    The original paper discloses substantial assistance from OpenAI
+    language models in the research and exposition.
+review:
+  status: agent-reviewed
+  notes: >-
+    The agent compared quantifiers, ranges, dependence of constants
+    and normalizations with the first edition, checked the exported
+    types and definitions, and audited transitive proof dependencies.
+    Independent human review of the Lean proofs is not claimed.
+scope: >-
+  The 50 targets under TwoPrimes include all eleven numbered results,
+  consequences for prime pairs, the error summed over moduli, the
+  thin band of products and several strengthened bounds. The configuration
+  compares both original and improved parameter ranges. The permitted
+  axioms are propext, Classical.choice and Quot.sound.
+known_gaps:
+  - >-
+    The exceptional moduli may include every prime modulus. Nothing here
+    proves the assertion separately for each sufficiently large modulus.
+    Constants involving the Siegel–Walfisz theorem may be ineffective.
+  - >-
+    The comparison with a second route through the author's earlier
+    bilinear theorem in Section 3 and the historical discussion are
+    outside the comparison targets. The proved results are independent
+    of this alternative route.

@@ -1,6 +1,16 @@
 # Mathematical and implementation changes
 
+[Independent comparison](statements.md) · [Overview](../README.md)
+
 ## Source and scope
+
+All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.
+
+The proof gives the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
+
+The author's [Lean 4.35.0 checks](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/recherche/residues/Residues.lean) are now compiled as an exposed module under Lean 4.37.1. All 25 declarations were checked individually for axioms. The verification commands have been separated from the library. This port preserves the proofs and hypotheses of those 25 declarations.
+
+The new proof library establishes the claims of the first edition and the following extensions. No revised manuscript is hosted here.
 
 ## Section 4 · completion and the maximum over intervals
 
@@ -27,8 +37,6 @@ Let `p,r` be distinct primes in `(R,2R]` and `D = p r`. For each multiplier let 
 In the paper the sum is over units and the lower endpoint is `R^(32/33)`. Only one logarithm remains, from the elementary sum of gcds. No change to the range of the main distribution theorem follows here.
 
 The shift uses `W = floor(R^(2/3))`, `U = floor(S/W)`, `U ≤ u < 2U` and `0 ≤ v < W`. Translating the common index by `2 U W` makes all the indices nonnegative. For each fixed `u,k` the precise restriction on `v` is an interval. `Moving.Scales` records the no-wrap and invertibility conditions. `Moving.intervals` uses all order-convex subsets of the integral points in the symmetric real window, including the empty set. `Moving.peak` takes the two maxima in the paper. `Moving.lemma_4_1` restores its unit sum, original range and arbitrary positive exponent loss.
-
-## Verification status
 
 ## Lemma 3.1 · uniformity in U
 
@@ -390,11 +398,3 @@ from a finite identity for the two logarithms using positive increments
 and two upper intervals. This preserves the supremum over classes,
 intervals and real product cutoffs. The band example works for all
 `0 < β ≤ γ` with `β+γ < 1`, giving a factor `(log X)^(β+γ−1)`.
-
-All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.
-
-Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
-
-The author's [Lean 4.35.0 checks](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/recherche/residues/Residues.lean) are now compiled as an exposed module under Lean 4.37.1. All 25 declarations were checked individually for axioms. The verification commands have been separated from the library. There is no change to the original proofs or their hypotheses.
-
-The port leaves the published claims unchanged. No revised manuscript is hosted here.
