@@ -87,4 +87,10 @@ by the exact unit lift in KloostermanNumerators. `selection_exists`,
 `Selection.complete_cover`, `correlation_eq` and `combined` give the
 positive cover by a single set of divisors for every list.
 
+§8, (budget) and the two contributions. In `Conductors`, `weighted_fibre`,
+`countB`, `segment_eq` and `six_internal` handle the individual boxes.
+`average_peak`, `countA` and `small_sum` reconnect §§4, 6 and 7.
+`budget_square`, `budget` and `large_sum` cover all seven choices of m.
+`estimate` in `TraceEstimate.lean` combines the two bounds.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.

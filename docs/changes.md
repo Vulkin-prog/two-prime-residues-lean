@@ -135,6 +135,20 @@ Oε(R^(18ε)), independently of q. This removes both the separate range
 δ > R⁴⁰ and the dyadic grouping. The cover may overcount, with every term
 nonnegative.
 
+## §8. The budget as one squared inequality
+
+The two free neighbours are separated by an explicit permutation on
+eight positions. After projection onto the other positions, the exact
+linear coefficients coincide with those of the path in §7. The rotation
+is performed before the maximum multiplicity is averaged over the lists.
+For the other conductor range choose the largest m ≤ 6 such that
+(RH)^m ≤ d. Writing D = max(R³,R¹⁸/d), the whole exponent calculation
+reduces to `D min(R,d)² R^(2m) ≥ R^17`. For d ≤ R or m = 6 this follows
+directly. In the remaining case d < (RH)^(m+1) ≤ R^(2m+3).
+The proof uses integer powers and no logarithms or endpoint slack.
+The result is a bound for the actual distinct trace in terms of two
+explicit expressions, before the final choice of the smoothing degree.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

@@ -111,3 +111,13 @@ public import PrimeResidues.ConductorLift
 public import PrimeResidues.Selection
 public import PrimeResidues.SecondExpansion
 public import PrimeResidues.ConductorSplit
+public import PrimeResidues.BoxFibre
+public import PrimeResidues.ReducedBoxes
+public import PrimeResidues.SingleSaving
+public import PrimeResidues.RotateBox
+public import PrimeResidues.ListAverage
+public import PrimeResidues.PairContribution
+public import PrimeResidues.FeasibleLength
+public import PrimeResidues.ConductorBudget
+public import PrimeResidues.LargeContribution
+public import PrimeResidues.TraceEstimate
