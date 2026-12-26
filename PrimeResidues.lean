@@ -12,3 +12,11 @@ public import PrimeResidues.CollisionSpacing
 public import PrimeResidues.CollisionCells
 public import PrimeResidues.MeanGCD
 public import PrimeResidues.CollisionSum
+public import PrimeResidues.ShiftTest
+public import PrimeResidues.ProductShift
+public import PrimeResidues.MovingMaximum
+public import PrimeResidues.MovingParameters
+public import PrimeResidues.MovingScales
+public import PrimeResidues.MovingBound
+public import PrimeResidues.IntegerWindows
+public import PrimeResidues.SixthMoment

@@ -18,9 +18,19 @@ First bound the cube of the sum by `(#I)²` times the sum of cubes. Apply weight
 
 For the product shift, take `u ∈ [U,2U)`, `0 ≤ k < M` and arbitrary origins `A(x)`. If all `u` are units, `1 ≤ U ≤ M` and `4MU < D`, every row has `K ≤ 8 M U (1 + log(2U))`. Only the shifts are inverted. The multiplier can be any residue, including zero.
 
+## Section 4 · moving the origin
+
+Let `p,r` be distinct primes in `(R,2R]` and `D = p r`. For each multiplier let the integer interval have at most `floor(2 C S) + 1` places. The maximum over origins absorbs arbitrary translations. For `R^(2/3) ≤ S ≤ R` and `R` sufficiently large in terms of `C ≥ 1`, `Moving.six_strong` bounds the sum of the sixth powers of these maxima divided by `S⁶` over **all** residues modulo `D` by
+
+    cost(C) D R^(2/3) (1 + log R) / S².
+
+In the paper the sum is over units and the lower endpoint is `R^(32/33)`. Only one logarithm remains, from the elementary sum of gcds. No change to the range of the main distribution theorem follows here.
+
+The shift uses `W = floor(R^(2/3))`, `U = floor(S/W)`, `U ≤ u < 2U` and `0 ≤ v < W`. Translating the common index by `2 U W` makes all the indices nonnegative. For each fixed `u,k` the precise restriction on `v` is an interval. `Moving.Scales` records the no-wrap and invertibility conditions. `Moving.intervals` uses all order-convex subsets of the integral points in the symmetric real window, including the empty set. `Moving.peak` takes the two maxima in the paper. `Moving.lemma_4_1` restores its unit sum, original range and arbitrary positive exponent loss.
+
 ## Verification status
 
-The complete and maximal sixth moments and the uniform collision estimate in Section 4 are proved. All 11 numbered statements remain open, including the moving-origin bound and the prime-pair theorem.
+Lemma 4.1 is proved with extensions to all multipliers and shorter intervals. Ten of the eleven numbered statements remain open, including the prime-pair theorem.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

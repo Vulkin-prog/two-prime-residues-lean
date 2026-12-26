@@ -8,7 +8,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 1 | How many moduli have a missing class? | `th:classes`, `th:all`, `cor:strip` | Open |
 | 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | Open |
 | 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Open |
-| 4 | A short sum of reciprocals with a moving origin | `lem:six` | Open |
+| 4 | A short sum of reciprocals with a moving origin | `lem:six` | Proved |
 | 5 | An eighth power and the repeated indices | `lem:repeat` | Open |
 | 6 | Transforming one set of variables | Supporting argument | Open |
 | 7 | Counting frequencies with a prescribed sum | `lem:det` | Open |
@@ -22,10 +22,12 @@ An open section may contain checked intermediate results. Its full statement is 
 * §§5–7 · `two_components`, `crossing`, the collision and shift identities, `working_divisor` and `integer_lift` isolate finite bookkeeping steps.
 * §§1–3 and 8 · `local_gain` through `band_gain` check numerical inequalities. They do not prove the conductor estimates or the upper bounds for the exceptional set.
 
-## Section 4 · complete moment
+## Section 4 · full proof
 
 [TwoPrimes.lean](../PrimeResidues/TwoPrimes.lean) · `Moving.twenty_five` includes both finite-field arguments and the projection by the Chinese remainder theorem. [CompleteSixth.lean](../PrimeResidues/CompleteSixth.lean) · `Moving.moment_eq` and `Moving.complete_six` give the complete character sum and its estimate. [MaximalSixth.lean](../PrimeResidues/MaximalSixth.lean) · `Moving.maximal_six` and `Moving.maximal_uniform` control the maximum over prefixes. `Moving.pref_interval` handles arbitrary subintervals.
 
 [CollisionSum.lean](../PrimeResidues/CollisionSum.lean) · `Moving.row_eq` and `Moving.row_bound` count all collisions for a fixed first multiplier. The second multiplier is determined, and the spacing argument in `Moving.pair_count` applies after lifting. [RowInequality.lean](../PrimeResidues/RowInequality.lean) · `Moving.row_six` is the corresponding abstract sixth moment estimate.
 
-The complete and maximal sixth moments and the uniform collision estimate in Section 4 are proved. All 11 numbered statements remain open, including the moving-origin bound and the prime-pair theorem.
+[SixthMoment.lean](../PrimeResidues/SixthMoment.lean) · `Moving.lemma_4_1` treats the published maximum with `D = p r`. `Moving.six_strong` is the extension. `Moving.moving_six` includes an explicit threshold, with the constants in [MovingBound.lean](../PrimeResidues/MovingBound.lean). `Moving.largest_sum` combines the shift and the collision estimate for the actual maximizing choices, and `Moving.peak_le` covers every interval convention in the paper.
+
+Lemma 4.1 is proved with extensions to all multipliers and shorter intervals. Ten of the eleven numbered statements remain open, including the prime-pair theorem.
