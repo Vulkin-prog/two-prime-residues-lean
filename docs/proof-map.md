@@ -114,4 +114,13 @@ sharper inequality. In [LocalPower.lean](../PrimeResidues/LocalPower.lean)
 `Conductors.uniform_strong` gives the uniform exponent 566/33.
 `theorem_2_1` is now a corollary.
 
+## §3, the sieve for Lemma 3.2
+
+In the namespace `Sieve`, `harmonic_sift` and `mass_lower` control
+the truncation. `Closed.invert` and `Closed.diagonalize` give
+[the exact quadratic cost](../PrimeResidues/SelbergWeights.lean).
+See `weight_bound` and `total` for the absolute estimates,
+`major_prime` and `major_expand` for the majorant, and `pairs_mean`
+and `pairs_absolute` for the two sums needed in the two coordinates.
+
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.

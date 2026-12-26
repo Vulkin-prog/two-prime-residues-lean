@@ -131,3 +131,12 @@ public import PrimeResidues.UniformBilinear
 public import PrimeResidues.BoundedScales
 public import PrimeResidues.LocalPower
 public import PrimeResidues.RequiredScale
+public import PrimeResidues.SiftedHarmonic
+public import PrimeResidues.SieveSupport
+public import PrimeResidues.FiniteInversion
+public import PrimeResidues.SieveGram
+public import PrimeResidues.SelbergWeights
+public import PrimeResidues.WeightBounds
+public import PrimeResidues.AverageDivisors
+public import PrimeResidues.AbsoluteWeight
+public import PrimeResidues.SquaredWeights

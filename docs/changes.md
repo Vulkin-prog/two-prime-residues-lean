@@ -187,6 +187,27 @@ claim is made. The comparisons in §2 of the paper use different
 restrictions on the supports and on q. In particular 50/3 is still
 larger than 16.54 in the cited bounded-cofactor result.
 
+## §3. Exact sieve weights and a finite lower bound
+
+The weights for Lemma 3.2 are the specified Selberg weights on the
+squarefree integers d ≤ Z prime to the modulus q. Inversion and the
+bilinear diagonalization of the least common multiple kernel hold on
+every finite divisor-closed set of positive integers. Specializing gives
+λ₁ = 1, |λd| ≤ d/φ(d) and the equality in (sweights).
+
+The lower bound `2 G ≥ (φ(q)/q) log Z` holds for every q ≥ 1 and
+Z ≥ 1. Removing the multiples of a prime p from a divisor-closed set
+loses at most 1/p of its harmonic mass, by division by p. Starting from
+the initial segment, remove the primes dividing q, then write each
+remaining integer as e²d with d squarefree. The sum of 1/e² is at most 2
+by telescoping and 1/d ≤ 1/φ(d). This dispenses with a further cutoff on
+the primes and with an estimate of their mean logarithm.
+
+The total absolute weight is at most 4Z. Indeed the squarefree divisor
+expansion of d/φ(d) reduces the mean to the sum of 1/(n φ(n)), at most
+the double sum of 1/(ab)². This also gives an absolute bound of 8 for
+the sum of 1/φ over any dyadic interval of positive moduli.
+
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
