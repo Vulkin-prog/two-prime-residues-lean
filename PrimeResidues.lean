@@ -231,3 +231,8 @@ public import PrimeResidues.LogarithmicEndpoints
 public import PrimeResidues.PrimeAsymptotic
 public import PrimeResidues.EveryClass
 public import PrimeResidues.PowerShortenings
+public import PrimeResidues.SmallLevels
+public import PrimeResidues.PositiveJumps
+public import PrimeResidues.WeightedError
+public import PrimeResidues.WeightedAggregate
+public import PrimeResidues.StripExample

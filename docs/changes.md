@@ -382,6 +382,15 @@ set for a family of independently moving upper intervals within the
 scale of summation. The user-chosen minimum fraction is fixed before
 taking the large-Q limit.
 
+## Further consequences of Theorem 1.2 and Corollary 1.3
+
+The little-o result from the abstract holds for any real level function
+`B=o(√log X)`, including changes of sign. The weighted estimate follows
+from a finite identity for the two logarithms using positive increments
+and two upper intervals. This preserves the supremum over classes,
+intervals and real product cutoffs. The band example works for all
+`0 < β ≤ γ` with `β+γ < 1`, giving a factor `(log X)^(β+γ−1)`.
+
 All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

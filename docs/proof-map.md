@@ -224,4 +224,13 @@ at order 18, `Density.numerical` with the stronger percentages and
   quantification over every reduced class. `Products.power_result`
   is the general lower bound.
 
+## Further consequences from §1
+
+`Products.abstract_aggregate` and `Products.aggregate_pi` in
+`SmallLevels` give both little-o conclusions. `PositiveJumps`,
+`WeightedError` and `WeightedAggregate` prove `Products.weighted`
+with the same moving intervals and product cutoff. `StripExample`
+checks the specified exponents in `Products.strip_example` and the
+generalization `Products.strip_rates`.
+
 All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.
