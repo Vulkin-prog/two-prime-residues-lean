@@ -362,6 +362,26 @@ At `δ=1/70000` and `δ=1/1000` this proves, respectively, more than
 99.13% and 40.09% with the error tolerance of the paper. Rational
 upper bounds 24/5 and 1 on the two logarithms suffice.
 
+## Abstract. Relative errors and unequal primes
+
+There is a proof independent of any estimate for the number of roots of
+a quadratic congruence. Partition both axes into k intervals. Every equal
+pair belongs to one of the k diagonal tiles. After multiplication by φ(q)
+the total cost of deleting them is at most
+`25X²/k + k φ(q) E_q(X,X)`. This works even for a composite modulus, and
+also for two independently chosen intervals. Passing from the coprime
+prime counts to the ordinary ones costs at most `8X ω(q)` in this
+normalization. A larger logarithmic precision in Theorem 1.1 absorbs
+both errors.
+
+For both power shortenings there is also a relative asymptotic with
+the indicated proportions of moduli. Two distinct primes can be chosen
+in the upper half of the interval ending at `q^(1−δ)`. For each fixed
+logarithmic shortening the relative estimates hold on the same good
+set for a family of independently moving upper intervals within the
+scale of summation. The user-chosen minimum fraction is fixed before
+taking the large-Q limit.
+
 All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

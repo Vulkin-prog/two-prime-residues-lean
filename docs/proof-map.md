@@ -206,4 +206,22 @@ to their boundaries. `DensityConstants` proves `Density.power_proportion`
 at order 18, `Density.numerical` with the stronger percentages and
 `Density.theorem_1_1` with all three original conclusions at a common threshold.
 
+## Consequences after Theorem 1.1
+
+* `Products.hits` counts ordered pairs in the given reduced class.
+  `Products.pairs` has a Boolean parameter for excluding equality.
+  `OrderedCounts`, `PrimeAverages` and `DiagonalTiles` prove
+  `Products.finite_accuracy`, with the ordinary prime counts on the right.
+* `RelativePrecision` and `RelativeCounts` give the relative bound
+  whenever each interval contains at least `X/(log Q)^2` primes.
+  `PrimeProportion`, `UniformProfile` and `LogarithmicEndpoints` control
+  the intervals with moving endpoints.
+* `PrimeAsymptotic` proves `Products.both`, `Products.abstract_log`
+  and `Products.abstract_full`. Here `piCount` counts all primes up to
+  the real endpoint, even those dividing the modulus.
+* `EveryClass` and `PowerShortenings` prove `Products.abstract_powers`
+  including the existence of unequal prime factors, with explicit
+  quantification over every reduced class. `Products.power_result`
+  is the general lower bound.
+
 All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.

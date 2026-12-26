@@ -220,3 +220,14 @@ public import PrimeResidues.SieveLimit
 public import PrimeResidues.IncludedWindow
 public import PrimeResidues.StrictProportions
 public import PrimeResidues.DensityConstants
+public import PrimeResidues.OrderedCounts
+public import PrimeResidues.PrimeAverages
+public import PrimeResidues.DiagonalTiles
+public import PrimeResidues.RelativePrecision
+public import PrimeResidues.RelativeCounts
+public import PrimeResidues.PrimeProportion
+public import PrimeResidues.UniformProfile
+public import PrimeResidues.LogarithmicEndpoints
+public import PrimeResidues.PrimeAsymptotic
+public import PrimeResidues.EveryClass
+public import PrimeResidues.PowerShortenings
