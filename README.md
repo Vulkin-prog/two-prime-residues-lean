@@ -8,7 +8,7 @@ PDF SHA-256 · `bec225a2661ea23779d0578c4e19fd26d4c71977de85cff01fd411ab0e317738
 
 The targets are the prime-pair asymptotic in every reduced class outside a common exceptional set of moduli, the aggregate error and the thin-strip consequence.
 
-The 25 preliminary checks in `PrimeResidues.Seed` have been ported. All 11 numbered statements are open, including the prime-pair theorem. No Palomar submission has been made for this work.
+The complete and maximal sixth moments in Section 4 are proved. All 11 numbered statements remain open, including the moving-origin bound and the prime-pair theorem. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 

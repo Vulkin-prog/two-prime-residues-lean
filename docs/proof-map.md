@@ -18,8 +18,12 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [Seed.lean](../PrimeResidues/Seed.lean) keeps the original namespace `Residues`.
 
-* §4 · `cleared` through `six_shifts` bound the number of roots after grouping coincident poles, assuming a surviving coefficient. The use of these bounds for two prime moduli and the analytic sixth moment still require proof.
+* §4 · `cleared` through `six_shifts` bound the number of roots after grouping coincident poles, assuming a surviving coefficient. The deduction for two prime moduli is supplied below.
 * §§5–7 · `two_components`, `crossing`, the collision and shift identities, `working_divisor` and `integer_lift` isolate finite bookkeeping steps.
 * §§1–3 and 8 · `local_gain` through `band_gain` check numerical inequalities. They do not prove the conductor estimates or the upper bounds for the exceptional set.
 
-The 25 preliminary checks in `PrimeResidues.Seed` have been ported. All 11 numbered statements are open, including the prime-pair theorem.
+## Section 4 · complete moment
+
+[TwoPrimes.lean](../PrimeResidues/TwoPrimes.lean) · `Moving.twenty_five` includes both finite-field arguments and the projection by the Chinese remainder theorem. [CompleteSixth.lean](../PrimeResidues/CompleteSixth.lean) · `Moving.moment_eq` and `Moving.complete_six` give the complete character sum and its estimate. [MaximalSixth.lean](../PrimeResidues/MaximalSixth.lean) · `Moving.maximal_six` and `Moving.maximal_uniform` control the maximum over prefixes. `Moving.pref_interval` handles arbitrary subintervals.
+
+The complete and maximal sixth moments in Section 4 are proved. All 11 numbered statements remain open, including the moving-origin bound and the prime-pair theorem.
