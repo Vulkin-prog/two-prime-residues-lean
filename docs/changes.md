@@ -48,7 +48,13 @@ The integer rows are the coefficient vectors multiplied by their own new prime d
 
 Choose the smallest divisor k of q at least R^a, for any positive integer a. If k is composite, both parts of a proper factorisation are smaller divisors of q, so k ≤ R^(2a). Otherwise k has two divisors. This avoids an ordered traversal of the prime factors. A single set of size O(R^ε) now works for every δ dividing q, including arbitrarily large q. The divisor estimate comes from the pinned PrimeVariance library.
 
-Lemmas 3.1, 4.1 and 7.1 are proved. The last has a constant loss and a weaker modulus hypothesis. Eight of the eleven numbered statements remain open, including the prime-pair theorem.
+## Repeated cycles in §5 · sums of squares
+
+For real symmetric block matrices with zero diagonal blocks, at most KR labels, at most KR coordinates per label and absolute row sums at most K/R into each block, the trace at any one fibre is bounded above by twice the signed contribution of the distinct-label cycles plus (4096 K^17 + 8192 K^15)/√R when R ≥ (16 K⁴)². This gives the required order with an explicit constant and allows the absolute value to be taken only after averaging the signed terms. The absolute row assumption is useful for the arithmetic matrix and is stronger in general than an operator norm bound on the blocks.
+
+The argument counts two different pair equalities by recovering two omitted coordinates of the label list. A single coincidence is kept signed, then expressed as a sum of traces of diagonal compressions. The longer segment has length four, five or six. Two applications of the nonnegativity of a sum of squares give a²(T₄ + T₆) ≤ a³ T₂ + T₈ for 0 ≤ a ≤ 1 and Tⱼ = tr(Bʲ). Taking a = 16 K⁴/√R absorbs the term in T₈. No spectral decomposition is needed.
+
+Lemmas 3.1, 4.1 and 7.1 are proved. The repeated-cycle estimate has been verified for symmetric block matrices with absolute row bounds. The arithmetic specialisation and the other numbered statements are pending.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

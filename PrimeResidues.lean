@@ -42,3 +42,13 @@ public import PrimeResidues.TriangularCount
 public import PrimeResidues.ReverseLabels
 public import PrimeResidues.PrescribedSum
 public import PrimeResidues.SelectedDivisor
+public import PrimeResidues.EightEdges
+public import PrimeResidues.RowControl
+public import PrimeResidues.FixedList
+public import PrimeResidues.TwoEqualities
+public import PrimeResidues.RepeatError
+public import PrimeResidues.SinglePair
+public import PrimeResidues.DiagonalProduct
+public import PrimeResidues.TraceSquares
+public import PrimeResidues.ShortSide
+public import PrimeResidues.RepeatBound

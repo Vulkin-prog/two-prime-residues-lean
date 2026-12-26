@@ -40,4 +40,8 @@ In `Residues.Frequencies`, [MinorBounds.lean](../PrimeResidues/MinorBounds.lean)
 
 For the separate auxiliary modulus in §7, [SelectedDivisor.lean](../PrimeResidues/SelectedDivisor.lean) · `Frequencies.select` proves (qstar) and `Frequencies.working_set` proves the simultaneous form of (qprime), using `working_divisor`. Set a = 18.
 
-Lemmas 3.1, 4.1 and 7.1 are proved. The last has a constant loss and a weaker modulus hypothesis. Eight of the eleven numbered statements remain open, including the prime-pair theorem.
+## Section 5 · matrix estimate
+
+In `Residues.Repeats`, [EightEdges.lean](../PrimeResidues/EightEdges.lean) · `trace_eight` expands the trace. [RepeatError.lean](../PrimeResidues/RepeatError.lean) · `overlap_le` and `accounting` bound multiple repetitions. [DiagonalProduct.lean](../PrimeResidues/DiagonalProduct.lean) · `meet_gap` and [ShortSide.lean](../PrimeResidues/ShortSide.lean) · `signed_le` retain signs for the remaining coincidences. [TraceSquares.lean](../PrimeResidues/TraceSquares.lean) · `combined` interpolates the even traces. [RepeatBound.lean](../PrimeResidues/RepeatBound.lean) · `at_point` and `average` complete the estimate under `Control`.
+
+Lemmas 3.1, 4.1 and 7.1 are proved. The repeated-cycle estimate has been verified for symmetric block matrices with absolute row bounds. The arithmetic specialisation and the other numbered statements are pending.
