@@ -313,7 +313,17 @@ Here Q can be any positive real and V any real at least one with Q/V ≤ min(M,N
 
 To see the logarithmic exponent, let B = 3A. Choose θ below 1/48 with (33+ε)θ ≥ 33/48 and Cθ ≥ B. Apply the local theorem with η = 1/48−θ. On R = 2^i U its saving is bounded by 2^(−iθ) (log X)^(−B). Summing this geometric progression avoids an extra logarithm. The cofactor term uses (ls) at precision B+1 on at most 3 log X blocks. The power 33/599 comes from adding one to the uniform cofactor exponent 566/33 and taking the reciprocal.
 
-Theorem 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. The three statements in Section 1 remain open.
+## Theorem 1.2. Both estimates up to any fixed exponent below 4/3
+
+Fix 1 ≤ a < 4/3. With MN = X² the bounds in (all) and (one) hold with their stated right sides throughout
+
+    X^(2−a) ≤ M ≤ N,     0 ≤ B ≤ (a−1)log X,     0 < Q ≤ X^a.
+
+Constants and thresholds may depend on a. The exponent 4/3 is excluded. In (one) the lower restriction on Q can be dropped, so the estimate at a = 11/10 is uniform even in D.
+
+Use the individual upper bound with an intermediate exponent between a and 4/3 to cover the full dyadic interval. Above √X the omitted set costs O((log V + log log X)/log X) in reciprocal totient mass, including when U ≥ P. On the good set precision 3 suffices. Below √X the whole dyadic interval is covered by (small) at the same precision. Finally start summing at X/(log X)^10 and count the last truncated interval only once.
+
+Theorems 1.2 and 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 and Corollary 1.3 remain open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

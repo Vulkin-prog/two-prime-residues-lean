@@ -175,4 +175,8 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `Transfer.good` is exactly the family defined by a prime of multiplicity one in the designated interval, as shown by `mem_good`. `DyadicCover` and `GoodFactor` use a positive cover of the sum over that family. `SavingExponent` and `ThresholdControl` check all parameter restrictions. `Transfer.fixed_good` in `GoodSum` supplies the bound for a common rectangle. `GoodRange` applies the grid to give `Transfer.full_good` and `Transfer.power_good`, then `Transfer.proposition_2_2` with the published parameters.
 
-Theorem 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. The three statements in Section 1 remain open.
+## Theorem 1.2. Complete statement
+
+`MissingMass` and `AggregateScale` sum the omitted moduli. `Aggregate.large_dyad` and `Aggregate.any_dyad` combine this with the good moduli and the initial interval. `SumPlates` supplies a finite summation with a truncated last plate. `Aggregate.all_levels` in `LevelHeight` gives the cumulative estimate. `AggregateTheorem` packages both conclusions in `Aggregate.aggregate_strong` and specializes to `Aggregate.theorem_1_2`. The definitions `height` and `bill` expand to the logarithmic factors in (one) and the full right side of (all), respectively.
+
+Theorems 1.2 and 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 and Corollary 1.3 remain open.

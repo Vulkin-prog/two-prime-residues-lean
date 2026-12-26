@@ -192,3 +192,10 @@ public import PrimeResidues.SavingExponent
 public import PrimeResidues.ThresholdControl
 public import PrimeResidues.GoodSum
 public import PrimeResidues.GoodRange
+public import PrimeResidues.MissingMass
+public import PrimeResidues.AggregateScale
+public import PrimeResidues.LargeDyad
+public import PrimeResidues.AllDyads
+public import PrimeResidues.SumPlates
+public import PrimeResidues.LevelHeight
+public import PrimeResidues.AggregateTheorem
