@@ -74,3 +74,11 @@ public import PrimeResidues.CoprimeFourier
 public import PrimeResidues.ShortBand
 public import PrimeResidues.BandScale
 public import PrimeResidues.UniformTail
+public import PrimeResidues.PrimeTransform
+public import PrimeResidues.PairedTransform
+public import PrimeResidues.ReciprocalTransform
+public import PrimeResidues.TwistBound
+public import PrimeResidues.TwistProduct
+public import PrimeResidues.HalfEdge
+public import PrimeResidues.ColumnIdentity
+public import PrimeResidues.EdgeFunction

@@ -79,6 +79,20 @@ The constant is uniform in q, both translations and the sampled class.
 The two spare averages give a summable inverse square, avoiding a factor
 depending on the number of frequencies qd.
 
+## §6. The local transform and the crossed edge
+
+The two centred kernels are transformed separately. A zero local frequency
+kills a whole leg, so the subsequent sum can safely run over the entire
+frequency box with those terms set to zero. On the surviving legs the
+correction is bounded by 1/(p−1). The edge is either identically zero or
+within 6/R of one reciprocal phase, with the multiplier given by CRT.
+At every complete frequency, including zero, its transform has norm at
+most 16√(pr). The proof uses the pinned Kloosterman estimate and a direct
+comparison of the corrected and ordinary transforms. The map from the
+two neighbouring frequencies to the shifted multiplier has exactly the
+fibres given by equality of the two crossed residues, even for inactive
+frequencies.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.

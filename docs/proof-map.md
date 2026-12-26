@@ -58,4 +58,10 @@ For (CS), [UnitCrossing.lean](../PrimeResidues/UnitCrossing.lean) · `unique_cro
 `Sizes` in `BandScale.lean` records the ranges and `Sizes.approximation` in
 `UniformTail.lean` supplies the error term.
 
+§6, (prime-ft), (fj) and (approx). In `Smooth`, see `hat_center`,
+`hat_pair`, `complete_g_bound`, `twist_bound`, `multiplier_unit`,
+`column_identity` and `Edge.at_int`. `Edge.alternative` and `Edge.hat_le`
+give the pointwise error and complete transform bound.
+`Edge.fibres` identifies equality of x/q on the full frequency box.
+
 Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
