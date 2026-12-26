@@ -155,4 +155,8 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `Distribution.sw_input` uses `LeanLab.PNTPort.PsiChi.psiChi_nonprincipal_bound`. The passage through `PrimePowersError` and `PrimeTheta` yields `theta_saving` for the log-weighted sum over primes. `AbelPrimes` and `PrimeIntervals` treat prefixes and their differences. `Distribution.small_twists` bounds the norm plus log X by a constant times `M/(log X)^A` for every fixed positive A, D, all sufficiently large X, every M at least `X^(1/2)` and every nonprincipal character with modulus at most `(log X)^D`.
 
-Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
+## Lemma 2.3. Complete statement
+
+`Distribution.twistSum` is the full sum with the primitive inducing characters in both factors and the principal term omitted. `ConductorWeight` regroups it exactly, including nonsquarefree moduli. `FullLargeSieve` keeps the conductor weight in the primitive transfer from PrimeVariance. `SievedSide` and `SievedPair` prove the weighted mean square and the two-sided prefix estimate. `PrefixComparison`, `ConductorCofactor` and `SievedConductor` yield the effective inequality `Distribution.sieve_estimate`. `SieveIntercept` and `SieveLevel` give `Distribution.twists_strong`, then `Distribution.lemma_2_3` for all D ≥ A−1.
+
+Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.

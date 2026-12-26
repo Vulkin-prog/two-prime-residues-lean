@@ -8,7 +8,7 @@ PDF SHA-256 · `bec225a2661ea23779d0578c4e19fd26d4c71977de85cff01fd411ab0e317738
 
 The targets are the prime-pair asymptotic in every reduced class outside a common exceptional set of moduli, the aggregate error and the thin-strip consequence.
 
-Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2. No Palomar submission has been made for this work.
+Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open. No Palomar submission has been made for this work.
 
 The local estimate in Theorem 2.1 holds with the same saving for `q ≥ R^(50/3) V^16`, hence uniformly for `q ≥ R^(566/33)` instead of `q ≥ R^18`. There is no upper bound on q.
 

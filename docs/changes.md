@@ -269,7 +269,19 @@ give an asymptotic formula on this enlarged range.
 
 The proof of Siegel–Walfisz in the pinned Windows dependency suffices, without any zero-free hypothesis. We remove proper prime powers with an elementary count, then remove the logarithmic weights by a finite Abel identity. Splitting at a common threshold `X^(1/4)` works for both prime variables whenever each side is at least `X^(1/2)`. Differencing selects the actual primes in any order-connected set, so this estimate is uniform even at included endpoints or in very short intervals. The constants at this step need not be effective.
 
-Theorem 2.1 and Lemmas 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Five of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
+## Lemma 2.3. A bound with an explicit dependence on the level
+
+Write L = log X. If MN = X² and both sides are at least √X, for each fixed A > 0 and uniformly for Z ≤ X², the entire left side of (ls) is at most
+
+    C(A) X²/L^A + 57600 (X/L) floor₊(Z).
+
+Thus the exponent C₁ = A − 1 suffices in the lemma. For instance A = 1 allows Z = X. The coefficient 57600 is explicit. The first constant and the threshold inherit the possible ineffectivity of Siegel–Walfisz.
+
+* Retain the conductor weight d/φ(d) in the Gauss sum argument of PrimeVariance. The cardinality of each prime interval is O(M/L), even on this enlarged range of side lengths. The mean square for the norm plus L is at most 7200 (M/L)(M+n²) through conductor n.
+* Apply Cauchy before removing the weight. The resulting prefix is bounded by 7200 (X/L) times X + (√M+√N)n + n². Compare prefixes against an atom X at 1 and the sequence √M+√N+2d. The decreasing test 1/max(L^A,d) gives a term linear in n with no extra logarithm. Cover d ≤ L^A separately by the previous estimate with exponent A+1.
+* Sum over the complementary factor m = q/d using φ(md) ≥ φ(m)φ(d). Only the constant part of the affine bound pays the harmonic loss. The linear part uses the convergent sum of 1/(mφ(m)), bounded by 4. This proof concerns (ls) before maximizing over intervals. No sharpness is asserted.
+
+Theorem 2.1 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorems 1.1 and 1.2, Corollary 1.3 and Proposition 2.2 remain open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

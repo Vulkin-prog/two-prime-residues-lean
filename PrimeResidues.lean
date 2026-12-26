@@ -163,3 +163,13 @@ public import PrimeResidues.PrimeTheta
 public import PrimeResidues.AbelPrimes
 public import PrimeResidues.PrimeIntervals
 public import PrimeResidues.SmallTwists
+public import PrimeResidues.PhiLog
+public import PrimeResidues.ConductorWeight
+public import PrimeResidues.FullLargeSieve
+public import PrimeResidues.SievedSide
+public import PrimeResidues.SievedPair
+public import PrimeResidues.PrefixComparison
+public import PrimeResidues.ConductorCofactor
+public import PrimeResidues.SievedConductor
+public import PrimeResidues.SieveIntercept
+public import PrimeResidues.SieveLevel
