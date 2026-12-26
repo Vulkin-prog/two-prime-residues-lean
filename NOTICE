@@ -15,3 +15,7 @@ Original SHA-256 · 32ed155ec57de7ae49c9970cb1111a74c40b75b0988b42eb0217865d803c
 The initial checks are adapted to the Lean 4.37.1 module system.
 The original attribution and scope statement are preserved.
 The diagnostic commands are kept outside the proof library.
+
+Targeted imports from Brice Pouly’s PrimeVariance (Apache-2.0).
+https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+Original notices and attributions are preserved in that dependency.

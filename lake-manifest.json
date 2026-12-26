@@ -3,6 +3,18 @@
   "packagesDir": ".lake/packages",
   "packages": [
     {
+      "url": "https://github.com/Vulkin-prog/prime-variance-lean.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "ee507c1dca1c2d8ad825ade691d9069d1abea1ce",
+      "name": "PrimeVariance",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "ee507c1dca1c2d8ad825ade691d9069d1abea1ce",
+      "inherited": false,
+      "configFile": "lakefile.toml"
+    },
+    {
       "url": "https://github.com/leanprover-community/mathlib4.git",
       "type": "git",
       "subDir": null,

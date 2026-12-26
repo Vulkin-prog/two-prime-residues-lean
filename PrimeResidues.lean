@@ -41,3 +41,4 @@ public import PrimeResidues.FutureWeights
 public import PrimeResidues.TriangularCount
 public import PrimeResidues.ReverseLabels
 public import PrimeResidues.PrescribedSum
+public import PrimeResidues.SelectedDivisor

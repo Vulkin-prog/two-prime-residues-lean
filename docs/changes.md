@@ -44,6 +44,10 @@ The full prescribed-sum estimate holds without the subpower loss. For each fixed
 
 The integer rows are the coefficient vectors multiplied by their own new prime denominator. Choose a maximal nonzero minor E, including the empty minor. Augment by the new row and the numerator column. Expansion down this column gives zero modulo q′ by maximality, even if E is a nonunit. The size estimate saves a factor R because the numerator column is short. The determinant therefore vanishes over the integers. Expansion along the new row forces the prime to divide the new numerator times E. At stage d+1, the bound |E| ≤ R^(3(d+1)) permits at most 3(d+1) exceptional primes greater than R. For all other primes the possible numerators occupy one residue class for each target. This saves the divisor-count loss in this lemma. The other steps in the article's argument are separate.
 
+## The auxiliary modulus in §7
+
+Choose the smallest divisor k of q at least R^a, for any positive integer a. If k is composite, both parts of a proper factorisation are smaller divisors of q, so k ≤ R^(2a). Otherwise k has two divisors. This avoids an ordered traversal of the prime factors. A single set of size O(R^ε) now works for every δ dividing q, including arbitrarily large q. The divisor estimate comes from the pinned PrimeVariance library.
+
 Lemmas 3.1, 4.1 and 7.1 are proved. The last has a constant loss and a weaker modulus hypothesis. Eight of the eleven numbered statements remain open, including the prime-pair theorem.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
