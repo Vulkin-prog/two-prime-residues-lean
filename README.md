@@ -1,0 +1,24 @@
+# Products of two primes in every reduced class for almost all moduli
+
+[Zenodo v1](https://doi.org/10.5281/zenodo.25660704) · [Hexagon](https://hexagonmath.org/2612.08499v1) · [Published TeX sources](https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/publications/sources/residues-sources.zip)
+
+PDF SHA-256 · `bec225a2661ea23779d0578c4e19fd26d4c71977de85cff01fd411ab0e317738`
+
+## Lean formalization in progress
+
+The targets are the prime-pair asymptotic in every reduced class outside a common exceptional set of moduli, the aggregate error and the thin-strip consequence.
+
+The 25 preliminary checks in `PrimeResidues.Seed` have been ported. All 11 numbered statements are open, including the prime-pair theorem. No Palomar submission has been made for this work.
+
+[Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
+
+## Build
+
+Lean 4.37.1 and Mathlib v4.37.1 are pinned. Run the following in a fresh checkout.
+
+```sh
+lake exe cache get
+lake build
+```
+
+The preliminary checks retain the author's CC BY 4.0 license. New code is licensed under Apache-2.0. OpenAI Codex (GPT-6) assisted with the port and verification.

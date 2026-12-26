@@ -1,0 +1,17 @@
+Products of two primes in every reduced class for almost all moduli
+Brice Pouly. Original paper, version 1 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.25660704
+https://hexagonmath.org/2612.08499v1
+
+New Lean code is licensed under Apache-2.0.
+The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
+Dependencies retain their licenses and authorship.
+
+PrimeResidues/Seed.lean
+Brice Pouly, Residues.lean (2026), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/Vulkin-prog/liouville-chowla-c0/blob/98efd94fde15ea2bfac64b18701710b222b46bd0/recherche/residues/Residues.lean
+Original SHA-256 · 32ed155ec57de7ae49c9970cb1111a74c40b75b0988b42eb0217865d803c393e
+The initial checks are adapted to the Lean 4.37.1 module system.
+The original attribution and scope statement are preserved.
+The diagnostic commands are kept outside the proof library.
