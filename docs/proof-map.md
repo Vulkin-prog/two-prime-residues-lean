@@ -26,4 +26,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [TwoPrimes.lean](../PrimeResidues/TwoPrimes.lean) · `Moving.twenty_five` includes both finite-field arguments and the projection by the Chinese remainder theorem. [CompleteSixth.lean](../PrimeResidues/CompleteSixth.lean) · `Moving.moment_eq` and `Moving.complete_six` give the complete character sum and its estimate. [MaximalSixth.lean](../PrimeResidues/MaximalSixth.lean) · `Moving.maximal_six` and `Moving.maximal_uniform` control the maximum over prefixes. `Moving.pref_interval` handles arbitrary subintervals.
 
-The complete and maximal sixth moments in Section 4 are proved. All 11 numbered statements remain open, including the moving-origin bound and the prime-pair theorem.
+[CollisionSum.lean](../PrimeResidues/CollisionSum.lean) · `Moving.row_eq` and `Moving.row_bound` count all collisions for a fixed first multiplier. The second multiplier is determined, and the spacing argument in `Moving.pair_count` applies after lifting. [RowInequality.lean](../PrimeResidues/RowInequality.lean) · `Moving.row_six` is the corresponding abstract sixth moment estimate.
+
+The complete and maximal sixth moments and the uniform collision estimate in Section 4 are proved. All 11 numbered statements remain open, including the moving-origin bound and the prime-pair theorem.
