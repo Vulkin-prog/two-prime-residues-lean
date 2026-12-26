@@ -20,3 +20,13 @@ public import PrimeResidues.MovingScales
 public import PrimeResidues.MovingBound
 public import PrimeResidues.IntegerWindows
 public import PrimeResidues.SixthMoment
+public import PrimeResidues.LogWeights
+public import PrimeResidues.SmallProduct
+public import PrimeResidues.LocalCost
+public import PrimeResidues.Peeling
+public import PrimeResidues.EulerUpper
+public import PrimeResidues.MertensRatio
+public import PrimeResidues.PowerChebyshev
+public import PrimeResidues.PowerDyad
+public import PrimeResidues.Reindex
+public import PrimeResidues.BadMass

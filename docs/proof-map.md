@@ -7,7 +7,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | --- | --- | --- | --- |
 | 1 | How many moduli have a missing class? | `th:classes`, `th:all`, `cor:strip` | Open |
 | 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | Open |
-| 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Open |
+| 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Lemma 3.1 proved. Lemma 3.2 open. |
 | 4 | A short sum of reciprocals with a moving origin | `lem:six` | Proved |
 | 5 | An eighth power and the repeated indices | `lem:repeat` | Open |
 | 6 | Transforming one set of variables | Supporting argument | Open |
@@ -30,4 +30,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 [SixthMoment.lean](../PrimeResidues/SixthMoment.lean) · `Moving.lemma_4_1` treats the published maximum with `D = p r`. `Moving.six_strong` is the extension. `Moving.moving_six` includes an explicit threshold, with the constants in [MovingBound.lean](../PrimeResidues/MovingBound.lean). `Moving.largest_sum` combines the shift and the collision estimate for the actual maximizing choices, and `Moving.peak_le` covers every interval convention in the paper.
 
-Lemma 4.1 is proved with extensions to all multipliers and shorter intervals. Ten of the eleven numbered statements remain open, including the prime-pair theorem.
+## Section 3 · omitted moduli
+
+All names below belong to `Residues.Omitted`. [Peeling.lean](../PrimeResidues/Peeling.lean) · `bad_iff`, `Bad.remove` and `supported_le` retain arbitrary higher multiplicities. [MertensRatio.lean](../PrimeResidues/MertensRatio.lean) · `mass_with_log` is the cumulative form. [PowerDyad.lean](../PrimeResidues/PowerDyad.lean) · `power_dyad` and [Reindex.lean](../PrimeResidues/Reindex.lean) · `reindex` localize the estimate. [BadMass.lean](../PrimeResidues/BadMass.lean) · `mass_bad`, `power_cutoff` and `lemma_3_1` give the general bound, the family of power cutoffs and both inequalities of (massbad), respectively. `cost_pos` verifies positivity of the explicit absolute constant.
+
+Lemmas 3.1 and 4.1 are proved, including uniformity in the lower prime cutoff and an extension to shorter intervals. Nine of the eleven numbered statements remain open, including the prime-pair theorem.

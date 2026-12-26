@@ -30,7 +30,15 @@ The shift uses `W = floor(R^(2/3))`, `U = floor(S/W)`, `U ≤ u < 2U` and `0 ≤
 
 ## Verification status
 
-Lemma 4.1 is proved with extensions to all multipliers and shorter intervals. Ten of the eleven numbered statements remain open, including the prime-pair theorem.
+## Lemma 3.1 · uniformity in U
+
+In the v1 proof the discarded multiples of squares of primes greater than U are charged O(1/U). For fixed U this error does not imply the claimed O(log U / log Q) estimate. The statement survives. The proof here keeps the square factors throughout, and works even when U = P.
+
+For all 2 ≤ U ≤ P ≤ 2Q and Q ≥ 2 the exceptional mass is at most an absolute constant times log U / log P. First bound its cumulative analogue through 2Q by a finite product over prime powers. Only the exponent 1 is forbidden at primes in (U,P]. All higher exponents together change the product by a bounded factor. A comparison of the products up to U, P and 2Q gives the necessary ratio of logarithms. The Mertens upper bound follows by cutting the squarefree product at the fourth power of the prime cutoff and estimating the logarithmic mean.
+
+To recover the dyadic bound, weight by log n and remove one whole prime power at a time. The complementary factor stays exceptional and the totient splits exactly. The sum of log m / φ(m) over all prime powers m in each dyad is bounded by Chebyshev's estimates, including the contribution of composite powers. Division by log Q finishes the proof. In particular P = Q^(1/A)/2 gives a bound linear in A for every real A ≥ 1, covering both A = 19 and A = 55. The published numerical proportion estimates still require a separate argument.
+
+Lemmas 3.1 and 4.1 are proved, including uniformity in the lower prime cutoff and an extension to shorter intervals. Nine of the eleven numbered statements remain open, including the prime-pair theorem.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

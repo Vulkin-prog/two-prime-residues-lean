@@ -8,7 +8,7 @@ PDF SHA-256 · `bec225a2661ea23779d0578c4e19fd26d4c71977de85cff01fd411ab0e317738
 
 The targets are the prime-pair asymptotic in every reduced class outside a common exceptional set of moduli, the aggregate error and the thin-strip consequence.
 
-Lemma 4.1 is proved with extensions to all multipliers and shorter intervals. Ten of the eleven numbered statements remain open, including the prime-pair theorem. No Palomar submission has been made for this work.
+Lemmas 3.1 and 4.1 are proved, including uniformity in the lower prime cutoff and an extension to shorter intervals. Nine of the eleven numbered statements remain open, including the prime-pair theorem. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
