@@ -123,4 +123,13 @@ See `weight_bound` and `total` for the absolute estimates,
 `major_prime` and `major_expand` for the majorant, and `pairs_mean`
 and `pairs_absolute` for the two sums needed in the two coordinates.
 
+## §3, the complete modular hyperbola
+
+In `Hyperbola`, `harmonic_gcd` and `fee_sum` control the nonprimitive
+frequencies. `inversion` counts with multiplicity across periods.
+`complete_le` and `complete_swap` allow either nonzero coordinate.
+The exact count `count_expand` leads through `mode_error` and
+`completion` to [the bounds for integer and real endpoints](../PrimeResidues/RealCompletion.lean)
+in `count_error` and `real_error`.
+
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.

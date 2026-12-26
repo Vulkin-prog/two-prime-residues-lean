@@ -140,3 +140,10 @@ public import PrimeResidues.WeightBounds
 public import PrimeResidues.AverageDivisors
 public import PrimeResidues.AbsoluteWeight
 public import PrimeResidues.SquaredWeights
+public import PrimeResidues.HarmonicGcd
+public import PrimeResidues.FourierDivisors
+public import PrimeResidues.FourierIntervals
+public import PrimeResidues.FourierHyperbola
+public import PrimeResidues.ProductExpansion
+public import PrimeResidues.ProductError
+public import PrimeResidues.RealCompletion

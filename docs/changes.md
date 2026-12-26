@@ -208,6 +208,25 @@ expansion of d/φ(d) reduces the mean to the sum of 1/(n φ(n)), at most
 the double sum of 1/(ab)². This also gives an absolute bound of 8 for
 the sum of 1/φ over any dyadic interval of positive moduli.
 
+## §3. Completing an unrestricted rectangle
+
+For any positive modulus q, any unit a and any nonnegative integer
+lengths U,V, the count of positive m ≤ U, n ≤ V with mn ≡ a modulo q
+differs from φ(q)UV/q² by at most
+
+    12 τ(q)² (1 + log q)² √q (1 + (U+V)/q).
+
+For real endpoints, add (U+V)/q. In either version U and V in the
+error may be replaced by upper bounds. The nonzero interval
+coefficients do not depend on the number of complete periods.
+At every pair of frequencies away from the origin, choose one
+nonzero coordinate and use the gcd loss in that coordinate alone.
+Exchanging the coordinates amounts to inverting and rescaling a
+unit. This also covers both axes. It replaces the multiplicative
+length loss in the displayed estimate of §3 by an additive one.
+The arithmetic input is the full composite-modulus Weil–Estermann
+bound from the pinned KloostermanNumerators library.
+
 Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
