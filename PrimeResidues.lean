@@ -208,3 +208,15 @@ public import PrimeResidues.StripCut
 public import PrimeResidues.StripAggregate
 public import PrimeResidues.ExceptionCount
 public import PrimeResidues.ExceptionalSet
+public import PrimeResidues.PrimeReciprocals
+public import PrimeResidues.LogWindow
+public import PrimeResidues.PrimeMassLimit
+public import PrimeResidues.SievedDyad
+public import PrimeResidues.EulerResidue
+public import PrimeResidues.TruncationCost
+public import PrimeResidues.TruncatedSieve
+public import PrimeResidues.SquareError
+public import PrimeResidues.SieveLimit
+public import PrimeResidues.IncludedWindow
+public import PrimeResidues.StrictProportions
+public import PrimeResidues.DensityConstants

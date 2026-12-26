@@ -335,7 +335,34 @@ for all sufficiently large X. For the lower bound take floor(W) full half-open i
 
 For 1 ≤ V ≤ √Q the good moduli that miss the simultaneous error tolerance number at most O_A(Q/(log Q)^3). The proof applies Proposition 2.2 at precision A+3 and compares the two logarithms directly. The omitted moduli give the stated exceptional set. Its order bound extends to all V ≥ 1 by the elementary count of the whole dyadic interval once V exceeds √Q. In that last range it need not give a positive proportion.
 
-Theorems 1.2 and 2.1, Corollary 1.3, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 remains open.
+## §3 — An explicit finite sieve for the percentages
+
+An upper bound at every even order `k` follows by inserting a prime into
+the sifted count of multiples of `d`. The signed difference from the Euler
+product satisfies an exact recursion. Its upper bound has two terms,
+`(Q/d) m^(k+1)/(k+1)!` and `(1+π)^k`, with `m` the reciprocal mass
+and `π` the number of primes in the window. The first is controlled by
+the first-order increment of a power and the second by floor rounding.
+There is no need to estimate repetitions in symmetric sums.
+The extra cost of allowing squares in the interval `(U,P]` is at most
+`Q m/U + P`. Partial summation of the prime number theorem supplies the
+limit of `m` on a fixed power window.
+
+## Theorem 1.1. Percentages for power shortenings
+
+For `V = Q^δ` and `0 < δ < 1/599`, every fixed proportion strictly below
+
+    1 − 599δ − log(1/(599δ))^19 / 19!
+
+is attained for all sufficiently large Q. The limit follows by approaching
+the exponents `33δ` and `33/599` from inside the window. At the latter
+endpoint the rounding exponent is still below one, since `594 < 599`.
+The count uses the actual number of integers in `(Q,2Q]`.
+At `δ=1/70000` and `δ=1/1000` this proves, respectively, more than
+99.13% and 40.09% with the error tolerance of the paper. Rational
+upper bounds 24/5 and 1 on the two logarithms suffice.
+
+All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

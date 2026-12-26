@@ -1,12 +1,12 @@
 # Proof map for residues
 
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25660704).
-An open section may contain checked intermediate results. Its full statement is still pending.
+The entries below match both the original and the strengthened statements.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | How many moduli have a missing class? | `th:classes`, `th:all`, `cor:strip` | Open |
-| 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | Theorem 2.1 proved. Proposition 2.2 and Lemma 2.3 open. |
+| 1 | How many moduli have a missing class? | `th:classes`, `th:all`, `cor:strip` | All three proved. |
+| 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | All three proved. |
 | 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Both proved. |
 | 4 | A short sum of reciprocals with a moving origin | `lem:six` | Proved |
 | 5 | An eighth power and the repeated indices | `lem:repeat` | Proved |
@@ -187,4 +187,23 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `Density.target`, `Density.exceptional` and `Density.majority` encode the common tolerance and its complementary sets. `Density.good_misses` gives the power saving inside the eligible family and `Density.exceptions` gives (exceptions). Neither estimate alone establishes the numerical proportions.
 
-Theorems 1.2 and 2.1, Corollary 1.3, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 remains open.
+### §3 — Truncation for the numerical clauses of Theorem 1.1
+
+* `PrimeReciprocals`, `LogWindow` and `PrimeMassLimit` prove
+  `Density.mass_limit` directly from the prime number theorem.
+* `SievedDyad`, `EulerResidue`, `TruncationCost` and `TruncatedSieve`
+  prove `Density.signed_truncation` at every order.
+* `SquareError` gives `Density.finite_bad` for primes of multiplicity one.
+  Counts are on the actual dyad of integers and all errors are explicit.
+
+## Theorem 1.1. Common error bound and strict proportions
+
+`Density.upper_limit` in `SieveLimit` gives the cost of the missing
+prime in a power window. `IncludedWindow` puts this window inside
+the permitted range and adds the error on the good family.
+`Density.proportion_limit` in `StrictProportions` takes both exponents
+to their boundaries. `DensityConstants` proves `Density.power_proportion`
+at order 18, `Density.numerical` with the stronger percentages and
+`Density.theorem_1_1` with all three original conclusions at a common threshold.
+
+All eleven numbered results are proved in Lean 4.37.1. The proof of Theorem 1.1 gives strict proportions above 99.13% and 40.09% at the two published shortenings.
