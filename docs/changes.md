@@ -149,7 +149,19 @@ The proof uses integer powers and no logarithms or endpoint slack.
 The result is a bound for the actual distinct trace in terms of two
 explicit expressions, before the final choice of the smoothing degree.
 
-Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
+## Theorem 2.1. Complete local estimate
+
+The exact saving `(V^33/R)^(1/48) R^η` follows for each η > 0.
+The single constant is chosen before the scale, the modulus, the two
+translations, all unit labels and both complex sequences. Any subset
+of the eligible prime labels may be used. The supports may be any
+finite subsets of the prescribed diameters, with coefficients bounded
+only where used. Empty supports and small values of R are included.
+The two threshold arguments, the absorption of the logarithm and the
+passage through the sixteenth root are part of the proof.
+No prime-distribution hypothesis is used in this theorem.
+
+Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

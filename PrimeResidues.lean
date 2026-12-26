@@ -121,3 +121,12 @@ public import PrimeResidues.FeasibleLength
 public import PrimeResidues.ConductorBudget
 public import PrimeResidues.LargeContribution
 public import PrimeResidues.TraceEstimate
+public import PrimeResidues.BudgetFormula
+public import PrimeResidues.PowerAllowance
+public import PrimeResidues.DistinctEstimate
+public import PrimeResidues.SixteenthRoot
+public import PrimeResidues.PlacedBound
+public import PrimeResidues.Enlargement
+public import PrimeResidues.UniformBilinear
+public import PrimeResidues.BoundedScales
+public import PrimeResidues.LocalPower

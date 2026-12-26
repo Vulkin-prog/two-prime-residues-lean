@@ -6,13 +6,13 @@ An open section may contain checked intermediate results. Its full statement is 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
 | 1 | How many moduli have a missing class? | `th:classes`, `th:all`, `cor:strip` | Open |
-| 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | Open |
+| 2 | Separating one prime factor of the modulus | `th:local`, `prop:good`, `lem:sieve` | Theorem 2.1 proved. Proposition 2.2 and Lemma 2.3 open. |
 | 3 | How much the other moduli cost | `lem:bad`, `lem:hyper` | Lemma 3.1 proved. Lemma 3.2 open. |
 | 4 | A short sum of reciprocals with a moving origin | `lem:six` | Proved |
 | 5 | An eighth power and the repeated indices | `lem:repeat` | Proved |
-| 6 | Transforming one set of variables | Supporting argument | Open |
+| 6 | Transforming one set of variables | Supporting argument | Proved by finite transforms |
 | 7 | Counting frequencies with a prescribed sum | `lem:det` | Proved |
-| 8 | Combining the two conductor ranges | Supporting argument | Open |
+| 8 | Combining the two conductor ranges | Supporting argument | Proved by a single divisor cover |
 
 ## Preliminary verifications
 
@@ -93,4 +93,14 @@ positive cover by a single set of divisors for every list.
 `budget_square`, `budget` and `large_sum` cover all seven choices of m.
 `estimate` in `TraceEstimate.lean` combines the two bounds.
 
-Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Seven of the eleven numbered statements remain open, including all three theorems.
+## Theorem 2.1
+
+[LocalPower.lean](../PrimeResidues/LocalPower.lean) · `Conductors.supported_intervals`
+gives the explicit statement with the two sums and no matrix or
+auxiliary parameters in the conclusion. `Conductors.theorem_2_1`
+packages the same result using `Repeats.Data`, `Problem` and
+`saving`. See `trace_rate`, `sixteen`, `diagonal` and `placed_bound`
+for the quantitative deduction, `full_bound` for the extension by
+zero and `bounded` for all remaining R.
+
+Theorem 2.1 and Lemmas 3.1, 4.1, 5.1 and 7.1 are proved. Six of the eleven numbered statements remain open, including Theorems 1.1 and 1.2.
