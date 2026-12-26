@@ -199,3 +199,10 @@ public import PrimeResidues.AllDyads
 public import PrimeResidues.SumPlates
 public import PrimeResidues.LevelHeight
 public import PrimeResidues.AggregateTheorem
+public import PrimeResidues.PrimeWindow
+public import PrimeResidues.StripProducts
+public import PrimeResidues.StripCard
+public import PrimeResidues.StripDivision
+public import PrimeResidues.MovingEndpoint
+public import PrimeResidues.StripCut
+public import PrimeResidues.StripAggregate

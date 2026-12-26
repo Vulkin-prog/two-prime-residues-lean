@@ -323,7 +323,15 @@ Constants and thresholds may depend on a. The exponent 4/3 is excluded. In (one)
 
 Use the individual upper bound with an intermediate exponent between a and 4/3 to cover the full dyadic interval. Above √X the omitted set costs O((log V + log log X)/log X) in reciprocal totient mass, including when U ≥ P. On the good set precision 3 suffices. Below √X the whole dyadic interval is covered by (small) at the same precision. Finally start summing at X/(log X)^10 and count the last truncated interval only once.
 
-Theorems 1.2 and 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 and Corollary 1.3 remain open.
+## Corollary 1.3. A wider strip and a higher level
+
+The extension of Theorem 1.2 allows both W and B up to (a−1) log X for any fixed 1 < a < 4/3. Both original right sides are retained. The proof gives the explicit size bounds
+
+    X² W / (256 log² X) ≤ #S(X,W) ≤ 432 X² W / log² X
+
+for all sufficiently large X. For the lower bound take floor(W) full half-open intervals with ratio two. For the upper bound and the error use at most 3W such intervals, with the final interval truncated. No asymptotic formula for a sum over a very short prime interval is needed. The map (p,r) ↦ pr is injective throughout the strip by p ≤ X < r. Clamping the moving endpoint to [X²,2X²] makes the difference of the two product cuts exact also when y ≤ X².
+
+Theorems 1.2 and 2.1, Corollary 1.3, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 remains open.
 
 Keep the same exceptional set for all reduced classes and product cutoffs. The result permits all prime moduli to be exceptional. The pair is ordered. The two positive-proportion constants are strict.
 

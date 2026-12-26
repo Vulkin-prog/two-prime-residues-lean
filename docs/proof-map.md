@@ -179,4 +179,8 @@ segment and `lemma_3_2` for the printed dyadic range.
 
 `MissingMass` and `AggregateScale` sum the omitted moduli. `Aggregate.large_dyad` and `Aggregate.any_dyad` combine this with the good moduli and the initial interval. `SumPlates` supplies a finite summation with a truncated last plate. `Aggregate.all_levels` in `LevelHeight` gives the cumulative estimate. `AggregateTheorem` packages both conclusions in `Aggregate.aggregate_strong` and specializes to `Aggregate.theorem_1_2`. The definitions `height` and `bill` expand to the logarithmic factors in (one) and the full right side of (all), respectively.
 
-Theorems 1.2 and 2.1, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 and Corollary 1.3 remain open.
+## Corollary 1.3. Complete statement
+
+`PrimeWindow` uses the prime number theorem from Mathlib. `Strip.mem_strip` specifies the set of integers in (strip), and `Strip.times_inj` proves uniqueness. `StripCard` and `StripDivision` count it. `MovingEndpoint` defines the maximal discrepancy of an integer set, with the usual residue-class summand by `standard_delta`. `Strip.signed_eq` in `StripCut` is the identity with two cutoffs. `StripAggregate` proves `Strip.strip_strong` and `Strip.corollary_1_3`.
+
+Theorems 1.2 and 2.1, Corollary 1.3, Proposition 2.2 and Lemmas 2.3, 3.1, 3.2, 4.1, 5.1 and 7.1 are proved. Theorem 1.1 remains open.
