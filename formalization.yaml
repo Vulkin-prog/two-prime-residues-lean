@@ -13,9 +13,15 @@ project:
     upper half of the interval ending at l^(1−1/1000). For primes on the
     scale X the sum of maximal discrepancies through level X exp(o(√log X))
     is o(π(X)²). The maximum allows the class, both intervals and a cutoff
-    on the product to vary with the modulus. The proof uses a centered
-    bilinear estimate for moduli qt with a varying prime t and a fixed
-    cofactor q, and a sixth moment of short reciprocal sums.
+    on the product to vary with the modulus. For 1 ≤ W ≤ (log X)/10
+    consider the set of integers in (X², 2X²] that are products of
+    two primes with one factor in (X exp(−W), X]. Its size is of
+    order X²W/(log X)². For each modulus maximize the discrepancy
+    over reduced classes and endpoints, then sum up to X exp(B). For
+    0 ≤ B ≤ (log X)/10 this sum divided by the size of the set is
+    O((B + log log X)(B + W + log log X)/log X). The proof uses a
+    centered bilinear estimate for moduli qt with a varying prime t
+    and a fixed cofactor q, and a sixth moment of short reciprocal sums.
   authors:
     - name: Brice Pouly
       github: Vulkin-prog
